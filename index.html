@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kachelofen, Kamin und Fliesen in Eilenburg | Ofenbau Lemke</title>
+<meta name="description" content="Kachelofen- und Kaminofenbau, Schornsteinbau und Fliesenarbeiten in Eilenburg und Dessau-Roßlau. Fliesenlegermeister und Ofenbauer Jörg Lemke plant jeden Ofen mit Ihnen, auf Wunsch mit 3D-Entwurf.">
+<link rel="canonical" href="https://ofenbau-lemke.de/">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        brand: { DEFAULT: '#D9480F', hover: '#B93C0C', accent: '#EF5919', soft: '#FFF2EB' },
+        ink: '#1F1F1F',
+        steel: '#4A4A4A'
+      },
+      fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+    }
+  }
+};
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --brand: #D9480F; --accent: #EF5919; --ink: #1F1F1F; }
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body { font-family: 'Inter', system-ui, sans-serif; color: var(--ink); background: #fff; overflow-x: hidden; }
+
+  /* Scroll-Reveal */
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  .d1 { transition-delay: .12s; } .d2 { transition-delay: .24s; } .d3 { transition-delay: .36s; }
+
+  /* Wort-für-Wort */
+  .word { display: inline-block; opacity: .18; transition: opacity .5s ease; }
+  .word.lit { opacity: 1; }
+
+  /* Hover-Lift für Karten */
+  .lift { transition: transform .35s ease, box-shadow .35s ease; }
+  .lift:hover { transform: translateY(-5px); box-shadow: 0 22px 40px -22px rgba(0,0,0,.45); }
+
+  /* Bilder mit Zoom beim Hover */
+  .zoom-wrap { overflow: hidden; }
+  .zoom-wrap img { transition: transform 1.1s ease; }
+  .zoom-wrap:hover img { transform: scale(1.06); }
+
+  /* Hero */
+  .hero-img { transform: scale(1.08); transition: transform 2.6s ease-out; }
+  .loaded .hero-img { transform: scale(1); }
+
+  /* Laufband */
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .marquee-track { display: flex; width: max-content; animation: marquee 32s linear infinite; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+
+  /* Fortschrittsbalken */
+  #progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--accent); z-index: 70; }
+
+  /* Header Schatten nach Scroll */
+  #site-header.scrolled { box-shadow: 0 6px 24px -12px rgba(0,0,0,.35); }
+
+  /* Projekt-Finder */
+  .opt[aria-pressed="true"] { background: var(--brand); color: #fff; border-color: var(--brand); }
+
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .chev { transform: rotate(45deg); }
+  .chev { transition: transform .3s ease; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal, .hero-img { transition: none; opacity: 1; transform: none; }
+    .word { opacity: 1; transition: none; }
+    .marquee-track { animation: none; }
+    .zoom-wrap img, .lift { transition: none; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Fliesenlegermeister und Ofenbauer Jörg Lemke",
+  "image": "https://ofenbau-lemke.de/bilder/start.jpg",
+  "telephone": "+49 160 1540370",
+  "email": "ofenbau-lemke@t-online.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Wilhelm-Raabe-Straße 11",
+    "postalCode": "04838",
+    "addressLocality": "Eilenburg",
+    "addressCountry": "DE"
+  },
+  "areaServed": ["Eilenburg", "Dessau-Roßlau"],
+  "url": "https://ofenbau-lemke.de/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Wie läuft ein Auftrag ab?", "acceptedAnswer": { "@type": "Answer", "text": "Am Anfang steht ein Gespräch über Funktion, Design und Raum. Auf Wunsch erstellen wir vorher einen 3D-Entwurf. Gebaut wird erst, wenn Planung und Design festgelegt sind." } },
+    { "@type": "Question", "name": "Kann ich die Planung vorher sehen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Mit der 3D-Planung sehen Sie Kamin, Ofen oder Bad schon vor der Umsetzung in Ihrem eigenen Raum." } },
+    { "@type": "Question", "name": "Was kostet ein Kachelofen?", "acceptedAnswer": { "@type": "Answer", "text": "Das hängt von Größe, Material und Heiztechnik ab. Eine konkrete Summe nennen wir nach dem Gespräch. Rufen Sie an oder senden Sie eine Anfrage." } },
+    { "@type": "Question", "name": "In welchem Gebiet arbeiten Sie?", "acceptedAnswer": { "@type": "Answer", "text": "Eilenburg und Umgebung sowie Dessau-Roßlau und Umgebung. Fragen Sie auch bei anderen Orten gern nach." } },
+    { "@type": "Question", "name": "Machen Sie auch Fliesenarbeiten im Bad?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Wir beraten bei Materialien und Details für Wand, Boden und komplette Bäder." } }
+  ]
+}
+</script>
+</head>
+
+<body class="antialiased">
+
+<!-- Scroll-Fortschritt -->
+<div id="progress" aria-hidden="true"></div>
+
+<!-- Sticky Header -->
+<header id="site-header" class="fixed inset-x-0 top-0 z-50 bg-white transition-shadow duration-300">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+    <a href="#top" class="flex items-center gap-3" aria-label="Zur Startseite">
+      <img src="bilder/logo_JL_01.png" alt="Logo Fliesenlegermeister und Ofenbauer Jörg Lemke" width="140" height="87" class="h-11 w-auto">
+    </a>
+    <nav class="hidden items-center gap-7 text-[15px] font-medium text-neutral-700 lg:flex" aria-label="Hauptmenü">
+      <a href="#leistungen" class="hover:text-brand">Leistungen</a>
+      <a href="#warum" class="hover:text-brand">Warum wir</a>
+      <a href="#referenzen" class="hover:text-brand">Referenzen</a>
+      <a href="#bewertungen" class="hover:text-brand">Bewertungen</a>
+      <a href="#faq" class="hover:text-brand">Fragen</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#kontakt" class="hidden rounded-md border border-brand px-4 py-2.5 text-sm font-semibold text-brand transition hover:bg-brand hover:text-white sm:inline-block">Anfrage senden</a>
+      <a href="tel:+491601540370" class="inline-flex items-center gap-2 rounded-md bg-brand px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-hover">
+        <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+        <span class="hidden sm:inline">0160 / 15 40 370</span><span class="sm:hidden">Anrufen</span>
+      </a>
+      <button id="menu-btn" class="rounded-md p-2 text-neutral-800 lg:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen">
+        <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="hidden border-t border-neutral-200 bg-white lg:hidden" aria-label="Mobiles Menü">
+    <div class="flex flex-col px-4 py-3 text-base font-medium text-neutral-800">
+      <a href="#leistungen" class="py-3 border-b border-neutral-100">Leistungen</a>
+      <a href="#warum" class="py-3 border-b border-neutral-100">Warum wir</a>
+      <a href="#referenzen" class="py-3 border-b border-neutral-100">Referenzen</a>
+      <a href="#bewertungen" class="py-3 border-b border-neutral-100">Bewertungen</a>
+      <a href="#faq" class="py-3 border-b border-neutral-100">Fragen</a>
+      <a href="#kontakt" class="py-3 font-semibold text-brand">Anfrage senden</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- 1. Hero -->
+<section class="relative isolate flex min-h-[92vh] items-center overflow-hidden pt-24">
+  <img src="bilder/start.jpg" alt="Kachelofen mit Feuer, individuell gebaut von Ofenbau Lemke" class="hero-img absolute inset-0 -z-20 h-full w-full object-cover" style="object-position: 50% 100%">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-black/85 via-black/60 to-black/25"></div>
+  <div class="mx-auto w-full max-w-6xl px-4 sm:px-6">
+    <div class="max-w-2xl text-white">
+      <p class="reveal in mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-medium backdrop-blur">
+        <span class="h-2 w-2 rounded-full bg-accent"></span> Eilenburg und Dessau-Roßlau sowie Umgebung
+      </p>
+      <h1 data-split class="text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">Kachelöfen, Kamine und Fliesenarbeiten in Eilenburg und Dessau-Roßlau</h1>
+      <p class="reveal d2 mt-6 max-w-xl text-lg leading-relaxed text-white/90">
+        Individuelle Kachelöfen und Kaminöfen, Schornsteinbau und Fliesenarbeiten im Bad. Jede Planung entsteht im persönlichen Gespräch, auf Wunsch mit 3D-Entwurf.
+      </p>
+      <div class="reveal d3 mt-9 flex flex-col gap-3 sm:flex-row">
+        <a href="tel:+491601540370" class="inline-flex items-center justify-center gap-2 rounded-md bg-brand px-7 py-4 text-base font-semibold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-brand-hover">
+          Jetzt anrufen: 0160 / 15 40 370
+        </a>
+        <a href="#kontakt" class="inline-flex items-center justify-center rounded-md border-2 border-white/80 px-7 py-4 text-base font-semibold text-white transition hover:-translate-y-0.5 hover:bg-white hover:text-ink">
+          Anfrage senden
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Trust-Leiste mit zählenden Zahlen -->
+<section class="border-b border-neutral-200 bg-white">
+  <div class="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-4 py-10 text-center sm:px-6 lg:grid-cols-4">
+    <div class="reveal">
+      <p class="text-4xl font-extrabold text-brand"><span data-count="4.6" data-decimals="1">4,6</span></p>
+      <p class="mt-1 text-sm text-neutral-600">Sterne bei Google</p>
+    </div>
+    <div class="reveal d1">
+      <p class="text-4xl font-extrabold text-brand"><span data-count="9" data-decimals="0">9</span></p>
+      <p class="mt-1 text-sm text-neutral-600">Google-Rezensionen</p>
+    </div>
+    <div class="reveal d2">
+      <p class="text-4xl font-extrabold text-brand">Meister</p>
+      <p class="mt-1 text-sm text-neutral-600">Fliesenlegermeister und Ofenbauer</p>
+    </div>
+    <div class="reveal d3">
+      <p class="text-4xl font-extrabold text-brand">2</p>
+      <p class="mt-1 text-sm text-neutral-600">Gewerke aus einer Hand: Ofen und Fliesen</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2b. Ofen-Bildfolge: Scroll steuert die Frames, Tür öffnet sich, Zoom ins Feuer -->
+<section id="feuer" class="relative bg-black" style="height: 300vh" aria-label="Ofentür öffnet sich, Blick ins Feuer">
+  <div class="sticky top-0 h-screen overflow-hidden">
+    <canvas id="fire-canvas" class="absolute inset-0 h-full w-full" aria-hidden="true"></canvas>
+    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-black/30"></div>
+    <p id="fire-cap" class="absolute inset-x-0 top-24 text-center text-sm font-semibold uppercase tracking-widest text-white/80">Scrollen Sie weiter</p>
+    <p id="fire-end" class="absolute inset-x-0 bottom-28 sm:bottom-12 px-6 text-center text-3xl font-extrabold text-white opacity-0 sm:text-5xl" style="text-shadow: 0 2px 18px rgba(0,0,0,.85)">Mit gesunder Wärme leben.</p>
+  </div>
+</section>
+
+<!-- 3. Laufband (Widget) -->
+<section class="marquee overflow-hidden bg-ink py-5 text-white" aria-label="Leistungen im Überblick">
+  <div class="marquee-track text-lg font-semibold uppercase tracking-wide">
+    <div class="flex shrink-0 items-center gap-10 pr-10" data-band>
+      <span>Kachelofenbau</span><span class="text-accent">•</span>
+      <span>Kaminofenbau</span><span class="text-accent">•</span>
+      <span>Schornsteinbau</span><span class="text-accent">•</span>
+      <span>Fliesenarbeiten</span><span class="text-accent">•</span>
+      <span>Naturstein</span><span class="text-accent">•</span>
+      <span>Badgestaltung</span><span class="text-accent">•</span>
+      <span>3D-Planung</span><span class="text-accent">•</span>
+    </div>
+    <div class="flex shrink-0 items-center gap-10 pr-10" aria-hidden="true">
+      <span>Kachelofenbau</span><span class="text-accent">•</span>
+      <span>Kaminofenbau</span><span class="text-accent">•</span>
+      <span>Schornsteinbau</span><span class="text-accent">•</span>
+      <span>Fliesenarbeiten</span><span class="text-accent">•</span>
+      <span>Naturstein</span><span class="text-accent">•</span>
+      <span>Badgestaltung</span><span class="text-accent">•</span>
+      <span>3D-Planung</span><span class="text-accent">•</span>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Leistungen -->
+<section id="leistungen" class="bg-white py-20 sm:py-28">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="reveal max-w-3xl">
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Kachelöfen, Kamine, Schornsteine und Fliesen aus einer Hand</h2>
+      <p class="mt-5 text-lg leading-relaxed text-neutral-600">Ein Ofen ist ein Stück Wohnkultur und soll zu Ihrem Haus passen. Deshalb planen wir jede Anlage und jedes Bad mit Ihnen, bevor gebaut wird.</p>
+    </div>
+
+    <!-- Leistung 1 -->
+    <div class="mt-16 grid items-center gap-10 md:grid-cols-2 md:gap-14">
+      <div class="reveal zoom-wrap overflow-hidden rounded-lg shadow-xl">
+        <div class="grid grid-cols-2 gap-3">
+          <img src="bilder/ofen_neu_01.jpg" alt="Kachelofen mit grüner Kachelverkleidung und Feuerraum, Ofenbau Lemke" loading="lazy" class="h-64 w-full object-cover sm:h-72">
+          <img src="bilder/google_08.jpg" alt="Kamin mit weißer Marmoreinfassung und schwarzem Feuerraum" loading="lazy" class="h-64 w-full object-cover sm:h-72">
+        </div>
+      </div>
+      <div class="reveal d1">
+        <h3 class="text-2xl font-bold sm:text-3xl">Kachelöfen und Kamine nach Ihren Vorstellungen</h3>
+        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Ein Kachelofen vermittelt ein besonderes Flair. Funktion, Heiztechnik, Form und Farbe stimmen wir im Gespräch auf Ihre Ansprüche ab. Ob Kacheln, Naturstein, Marmor oder Speckstein: Jeder Ofen wird ein Unikat, das zu Ihrem Raum passt.</p>
+        <ul class="mt-6 grid gap-3 text-neutral-800 sm:grid-cols-2">
+          <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Kachelofen mit Sitzbank</li>
+          <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Kaminofen mit Glasfront</li>
+          <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Materialien nach Wahl</li>
+          <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Planung vor dem Bau</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Leistung 2 -->
+    <div class="mt-20 grid items-center gap-10 md:grid-cols-2 md:gap-14">
+      <div class="reveal order-2 md:order-1">
+        <h3 class="text-2xl font-bold sm:text-3xl">Schornstein und Kaminofen-Anlagen nach Wunsch</h3>
+        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Schornstein und Ofen gehören zusammen. Wir richten die gesamte Anlage nach Ihren Wünschen und Vorstellungen aus, vom Schornstein bis zum fertigen Kaminofen im Raum.</p>
+        <a href="#kontakt" class="mt-7 inline-flex items-center gap-2 font-semibold text-brand hover:underline">Zur Anfrage <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="reveal d1 zoom-wrap order-1 overflow-hidden rounded-lg shadow-xl md:order-2">
+        <div class="grid grid-cols-2 gap-3">
+          <img src="bilder/Schornstein_10.jpg" alt="Runder Kaminofen in Weiß mit Abzugsrohr vor gefliester Wand" loading="lazy" class="h-64 w-full object-cover sm:h-72">
+          <img src="bilder/Schornstein_08.jpg" alt="Kaminofen mit dunkler Steinplattenverkleidung und Brennholz" loading="lazy" class="h-64 w-full object-cover sm:h-72">
+        </div>
+      </div>
+    </div>
+
+    <!-- Leistung 3 -->
+    <div class="mt-20 grid items-center gap-10 md:grid-cols-2 md:gap-14">
+      <div class="reveal zoom-wrap overflow-hidden rounded-lg shadow-xl">
+        <div class="grid grid-cols-2 gap-3">
+          <img src="bilder/fliesen_neu_05.jpg" alt="Modernes Bad mit Badewanne und warmen Wandfliesen" loading="lazy" class="h-64 w-full object-cover sm:h-72">
+          <img src="bilder/fliesen_neu_02.jpg" alt="Bad mit Mosaik-Fliesen in Mustern und Dusche" loading="lazy" class="h-64 w-full object-cover sm:h-72">
+        </div>
+      </div>
+      <div class="reveal d1">
+        <h3 class="text-2xl font-bold sm:text-3xl">Fliesen, Naturstein und Badgestaltung</h3>
+        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Wand, Boden oder ein komplettes Bad: Wir beraten Sie bei der Auswahl der Materialien und geben Hinweise zur Umsetzung. Sie entscheiden, ob Fliesen, Naturstein oder ein anderes Material es werden.</p>
+        <p class="mt-4 text-neutral-600">Auf Wunsch erstellen wir vorab eine 3D-Badplanung mit Fliesen, Möbeln, Wanne und Dusche.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Widget: Projekt-Finder -->
+<section class="bg-neutral-100 py-20 sm:py-24" aria-labelledby="finder-h">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6">
+    <div class="reveal text-center">
+      <h2 id="finder-h" class="text-3xl font-extrabold tracking-tight sm:text-4xl">Welches Projekt passt zu Ihnen?</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-lg text-neutral-600">Zwei kurze Fragen. Sie bekommen eine erste Einschätzung und können das Anliegen direkt an uns senden.</p>
+    </div>
+
+    <div id="finder" class="reveal mt-10 rounded-xl bg-white p-6 shadow-lg sm:p-10">
+      <!-- Schritt 1 -->
+      <div data-step="1">
+        <p class="text-sm font-semibold text-brand">Frage 1 von 2</p>
+        <p class="mt-1 text-xl font-bold">Was möchten Sie planen?</p>
+        <div class="mt-5 grid gap-3 sm:grid-cols-2">
+          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-what="ofen" aria-pressed="false">Kachelofen oder Kamin</button>
+          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-what="schornstein" aria-pressed="false">Schornstein oder Kaminofen-Anlage</button>
+          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-what="bad" aria-pressed="false">Bad oder Fliesen</button>
+          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-what="unsicher" aria-pressed="false">Ich bin mir noch unsicher</button>
+        </div>
+      </div>
+
+      <!-- Schritt 2 -->
+      <div data-step="2" class="hidden">
+        <p class="text-sm font-semibold text-brand">Frage 2 von 2</p>
+        <p class="mt-1 text-xl font-bold">Wie soll es weitergehen?</p>
+        <div class="mt-5 grid gap-3 sm:grid-cols-3">
+          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-how="gespraech" aria-pressed="false">Erst beraten lassen</button>
+          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-how="entwurf" aria-pressed="false">Mit 3D-Entwurf starten</button>
+          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-how="angebot" aria-pressed="false">Konkrete Anfrage stellen</button>
+        </div>
+        <button type="button" id="finder-back" class="mt-5 text-sm font-semibold text-neutral-600 underline underline-offset-4 hover:text-brand">Zurück</button>
+      </div>
+
+      <!-- Ergebnis -->
+      <div data-step="3" class="hidden" aria-live="polite">
+        <p class="text-sm font-semibold text-brand">Ihre erste Einschätzung</p>
+        <p id="finder-result" class="mt-2 text-xl font-bold"></p>
+        <p id="finder-text" class="mt-3 text-neutral-600"></p>
+        <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+          <button type="button" id="finder-send" class="rounded-md bg-brand px-6 py-3.5 font-semibold text-white transition hover:bg-brand-hover">Anfrage zu diesem Anliegen öffnen</button>
+          <button type="button" id="finder-reset" class="rounded-md border-2 border-neutral-300 px-6 py-3.5 font-semibold text-neutral-700 transition hover:border-brand hover:text-brand">Neu starten</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CTA-Block -->
+<section class="relative overflow-hidden bg-brand py-16 text-white sm:py-20">
+  <div class="mx-auto flex max-w-6xl flex-col items-center gap-8 px-4 text-center sm:px-6 lg:flex-row lg:justify-between lg:text-left">
+    <div class="reveal max-w-2xl">
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Ihr Vorhaben am Telefon besprechen</h2>
+      <p class="mt-4 text-lg text-white/90">Sagen Sie uns, was Sie vorhaben. Wir klären im Gespräch, was möglich ist und wie der nächste Schritt aussieht.</p>
+    </div>
+    <div class="reveal d1 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+      <a href="tel:+491601540370" class="inline-flex items-center justify-center rounded-md bg-white px-7 py-4 text-base font-bold text-brand shadow-lg transition hover:-translate-y-0.5 hover:bg-neutral-100">Jetzt anrufen</a>
+      <a href="mailto:ofenbau-lemke@t-online.de" class="inline-flex items-center justify-center rounded-md border-2 border-white px-7 py-4 text-base font-bold text-white transition hover:-translate-y-0.5 hover:bg-white hover:text-brand">E-Mail schreiben</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Warum wir -->
+<section id="warum" class="bg-white py-20 sm:py-28">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="reveal max-w-3xl">
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Warum Sie bei Ofenbau Lemke gut aufgehoben sind</h2>
+    </div>
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="reveal lift rounded-xl border border-neutral-200 bg-white p-7">
+        <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-xl font-extrabold">1</span></div>
+        <h3 class="text-lg font-bold">Meisterbetrieb mit zwei Gewerken</h3>
+        <p class="mt-3 text-neutral-600">Fliesenlegermeister und Ofenbauer in einer Hand. Ofen und Fliesen lassen sich so gut aufeinander abstimmen.</p>
+      </div>
+      <div class="reveal d1 lift rounded-xl border border-neutral-200 bg-white p-7">
+        <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-xl font-extrabold">2</span></div>
+        <h3 class="text-lg font-bold">Erst beraten, dann bauen</h3>
+        <p class="mt-3 text-neutral-600">Jeder Kachelofen wird erst gebaut, nachdem Funktion und Design gemeinsam festgelegt sind.</p>
+      </div>
+      <div class="reveal d2 lift rounded-xl border border-neutral-200 bg-white p-7">
+        <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-xl font-extrabold">3</span></div>
+        <h3 class="text-lg font-bold">3D-Entwurf vor dem Start</h3>
+        <p class="mt-3 text-neutral-600">Sie sehen Kamin, Ofen oder Bad schon vorher in Ihrem eigenen Raum. Das schafft Sicherheit bei der Entscheidung.</p>
+      </div>
+      <div class="reveal d3 lift rounded-xl border border-neutral-200 bg-white p-7">
+        <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-xl font-extrabold">4</span></div>
+        <h3 class="text-lg font-bold">Sauber und präzise ausgeführt</h3>
+        <p class="mt-3 text-neutral-600">Kunden auf Google loben die saubere Arbeitsweise, die fachliche Beratung und das präzise Ergebnis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Referenzen -->
+<section id="referenzen" class="bg-neutral-100 py-20 sm:py-28">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="reveal max-w-3xl">
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Ausgeführte Arbeiten, Auszug</h2>
+      <p class="mt-4 text-lg text-neutral-600">Kachelöfen, Kaminöfen, Schornsteinanlagen und Bäder aus unserer Praxis.</p>
+    </div>
+    <div class="mt-12 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
+      <div class="reveal zoom-wrap overflow-hidden rounded-lg"><img src="bilder/Ofen_03.jpg" alt="Moderner Kaminofen mit weißer Verkleidung im Wohnzimmer" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal d1 zoom-wrap overflow-hidden rounded-lg"><img src="bilder/Ofen_06.jpg" alt="Kaminofen mit weißer Verkleidung und Blick in den Garten" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal d2 zoom-wrap overflow-hidden rounded-lg"><img src="bilder/Ofen_07.jpg" alt="Kaminofen mit Holzablage vor großen Fenstern" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal zoom-wrap overflow-hidden rounded-lg"><img src="bilder/Schornstein_01.jpg" alt="Schwarzer Kaminofen auf Holzdielen in der Ecke" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal d1 zoom-wrap overflow-hidden rounded-lg"><img src="bilder/Schornstein_12.jpg" alt="Schwarzer Kaminofen mit roter Abdeckung vor Terrassentür" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal d2 zoom-wrap overflow-hidden rounded-lg"><img src="bilder/Schornstein_06.jpg" alt="Weißer Rundofen mit Katze auf Holzboden" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal zoom-wrap overflow-hidden rounded-lg"><img src="bilder/fliesen_neu_01.jpg" alt="Bad mit bunten Mosaikfliesen und Waschtisch" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal d1 zoom-wrap overflow-hidden rounded-lg"><img src="bilder/fliesen_neu_04.jpg" alt="Bad mit bodengleicher Dusche und warmen Wandfliesen" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal d2 zoom-wrap overflow-hidden rounded-lg"><img src="bilder/fliesen_neu_06.jpg" alt="Waschtisch mit Doppelbecken und warmer Wandfliese" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal zoom-wrap overflow-hidden rounded-lg"><img src="bilder/google_04.jpg" alt="Weißer Kachelofen mit dunkler Abdeckung in einem hellen Raum" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal d1 zoom-wrap overflow-hidden rounded-lg"><img src="bilder/google_05.jpg" alt="Runder weißer Kaminofen mit Glasplatte auf Holzboden" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal d2 zoom-wrap overflow-hidden rounded-lg"><img src="bilder/google_06.jpg" alt="Außentreppe aus dunklem Naturstein mit Bepflanzung" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+      <div class="reveal zoom-wrap overflow-hidden rounded-lg"><img src="bilder/google_07.jpg" alt="Bad mit Mosaik-Fliesen, Badewanne und Heizkörper" loading="lazy" class="h-56 w-full object-cover sm:h-72"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Widget: Wort-für-Wort -->
+<section class="bg-ink py-24 text-white sm:py-32">
+  <div class="mx-auto max-w-5xl px-4 text-center sm:px-6">
+    <p id="statement" class="text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl">
+      <span class="word" data-word>Mit</span> <span class="word" data-word>gesunder</span> <span class="word" data-word>Wärme</span> <span class="word" data-word>leben.</span>
+    </p>
+    <p class="reveal mx-auto mt-8 max-w-2xl text-lg text-white/75">Individuell und exklusiv gebaut, vom Kachelofen über den Kamin bis zum Schornstein.</p>
+  </div>
+</section>
+
+<!-- 10. Über uns -->
+<section id="ueber-uns" class="bg-white py-20 sm:py-28">
+  <div class="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:items-start">
+    <div class="reveal">
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Jörg Lemke, Fliesenlegermeister und Ofenbauer aus Eilenburg</h2>
+      <p class="mt-6 text-lg leading-relaxed text-neutral-600">Ich bin Fliesenlegermeister und Ofenbauer. Ich berate Sie persönlich, erstelle auf Wunsch Ihren 3D-Entwurf und begleite die Umsetzung von der ersten Idee bis zum fertigen Ergebnis.</p>
+      <p class="mt-4 text-lg leading-relaxed text-neutral-600">Gern gebe ich Ihnen nützliche Hinweise und Tipps, damit Ihr Ofen oder Ihr Bad genau so wird, wie Sie es sich vorstellen.</p>
+    </div>
+    <div class="reveal d1 grid gap-4">
+      <img src="bilder/google_09.jpg" alt="Handwerker bei der Arbeit an einer Wand mit Absauggerät" loading="lazy" class="h-64 w-full rounded-xl object-cover object-top">
+      <div class="lift rounded-xl bg-neutral-100 p-6">
+        <p class="font-bold">Handwerksmeister</p>
+        <p class="mt-1 text-neutral-600">Fliesenlegermeister und Ofenbauer, Meisterbetrieb in der Bundesrepublik Deutschland.</p>
+      </div>
+      <div class="lift rounded-xl bg-neutral-100 p-6">
+        <p class="font-bold">Kachelofen, Kamin und Fliesen</p>
+        <p class="mt-1 text-neutral-600">Ofenbau und Fliesenarbeiten, beides aus einer Hand.</p>
+      </div>
+      <div class="lift rounded-xl bg-neutral-100 p-6">
+        <p class="font-bold">Eilenburg</p>
+        <p class="mt-1 text-neutral-600">Wilhelm-Raabe-Straße 11, 04838 Eilenburg. Einsatzgebiet Eilenburg und Umgebung sowie Dessau-Roßlau und Umgebung.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Google-Bewertungen -->
+<section id="bewertungen" class="bg-neutral-100 py-20 sm:py-28">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="reveal flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Was Kunden auf Google über die Arbeit schreiben</h2>
+      </div>
+      <div class="flex items-center gap-4 rounded-xl bg-white px-6 py-4 shadow-sm">
+        <span class="text-4xl font-extrabold text-brand">4,6</span>
+        <div>
+          <p class="text-amber-500" aria-label="4,6 von 5 Sternen">★★★★★</p>
+          <p class="text-sm text-neutral-600">aus 9 Rezensionen bei Google</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-12 grid gap-6 md:grid-cols-3">
+      <figure class="reveal lift flex flex-col rounded-xl bg-white p-8 shadow-sm">
+        <p class="text-amber-500" aria-hidden="true">★★★★★</p>
+        <blockquote class="mt-4 flex-1 text-lg leading-relaxed text-neutral-800">„Er hat zu unserer vollsten Zufriedenheit unseren neuen Kaminofen eingebaut.“</blockquote>
+        <figcaption class="mt-6 text-sm font-semibold text-neutral-600">H. L., Google-Rezension</figcaption>
+      </figure>
+      <figure class="reveal d1 lift flex flex-col rounded-xl bg-white p-8 shadow-sm">
+        <p class="text-amber-500" aria-hidden="true">★★★★★</p>
+        <blockquote class="mt-4 flex-1 text-lg leading-relaxed text-neutral-800">„Sowohl die Ofenbau-Arbeiten als auch die Fliesenlegerarbeiten wurden fachgerecht, sauber und mit hoher handwerklicher Präzision ausgeführt.“</blockquote>
+        <figcaption class="mt-6 text-sm font-semibold text-neutral-600">S. M., Google-Rezension</figcaption>
+      </figure>
+      <figure class="reveal d2 lift flex flex-col rounded-xl bg-white p-8 shadow-sm">
+        <p class="text-amber-500" aria-hidden="true">★★★★★</p>
+        <blockquote class="mt-4 flex-1 text-lg leading-relaxed text-neutral-800">„Es wurde ordentlich und vorausschauend beraten.“</blockquote>
+        <figcaption class="mt-6 text-sm font-semibold text-neutral-600">Google-Rezension</figcaption>
+      </figure>
+    </div>
+
+    <div class="reveal mt-10 text-center">
+      <a href="https://www.google.com/maps/search/?api=1&query=Ofenbau+Lemke+Eilenburg" target="_blank" rel="noopener" class="font-semibold text-brand hover:underline">Alle Bewertungen auf Google ansehen</a>
+    </div>
+  </div>
+</section>
+
+<!-- 12. FAQ -->
+<section id="faq" class="bg-white py-20 sm:py-28">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <h2 class="reveal text-center text-3xl font-extrabold tracking-tight sm:text-4xl">Häufige Fragen zu Kachelofen, Kamin und Fliesen</h2>
+    <div class="mt-12 divide-y divide-neutral-200 rounded-xl border border-neutral-200">
+      <details class="reveal group p-6" open>
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Wie läuft ein Auftrag ab?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Am Anfang steht ein Gespräch über Funktion, Design und Raum. Auf Wunsch erstellen wir vorher einen 3D-Entwurf. Gebaut wird erst, wenn Planung und Design festgelegt sind.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Kann ich die Planung vorher sehen?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Ja. Mit der 3D-Planung sehen Sie Kamin, Ofen oder Bad schon vor der Umsetzung in Ihrem eigenen Raum.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Was kostet ein Kachelofen?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Das hängt von Größe, Material und Heiztechnik ab. Eine konkrete Summe nennen wir nach dem Gespräch. Rufen Sie an oder senden Sie eine Anfrage.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">In welchem Gebiet arbeiten Sie?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Eilenburg und Umgebung sowie Dessau-Roßlau und Umgebung. Fragen Sie auch bei anderen Orten gern nach.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Machen Sie auch Fliesenarbeiten im Bad?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Ja. Wir beraten bei Materialien und Details für Wand, Boden und komplette Bäder.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 13. Kontakt und Formular -->
+<section id="kontakt" class="bg-neutral-100 py-20 sm:py-28">
+  <div class="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-5">
+    <div class="reveal lg:col-span-2">
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Anfrage senden oder direkt anrufen</h2>
+      <div class="mt-8 space-y-6 text-neutral-800">
+        <div>
+          <p class="font-bold">Telefon</p>
+          <a href="tel:+491601540370" class="text-lg font-semibold text-brand hover:underline">0160 / 15 40 370</a>
+        </div>
+        <div>
+          <p class="font-bold">E-Mail</p>
+          <a href="mailto:ofenbau-lemke@t-online.de" class="text-lg font-semibold text-brand hover:underline">ofenbau-lemke@t-online.de</a>
+        </div>
+        <div>
+          <p class="font-bold">Anschrift</p>
+          <p class="text-neutral-700">Fliesenlegermeister und Ofenbauer Jörg Lemke<br>Wilhelm-Raabe-Straße 11<br>04838 Eilenburg</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Wilhelm-Raabe-Stra%C3%9Fe+11+04838+Eilenburg" target="_blank" rel="noopener" class="mt-2 inline-block font-semibold text-brand hover:underline">Route in Google Maps öffnen</a>
+        </div>
+        <div>
+          <p class="font-bold">Einsatzgebiet</p>
+          <p class="text-neutral-700">Eilenburg und Umgebung, Dessau-Roßlau und Umgebung</p>
+        </div>
+      </div>
+    </div>
+
+    <form id="anfrage" class="reveal d1 space-y-5 rounded-xl bg-white p-6 shadow-lg sm:p-8 lg:col-span-3" novalidate>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <div>
+          <label for="f-name" class="mb-1.5 block text-sm font-semibold">Name *</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required class="w-full rounded-md border border-neutral-300 px-4 py-3 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30">
+        </div>
+        <div>
+          <label for="f-tel" class="mb-1.5 block text-sm font-semibold">Telefon *</label>
+          <input id="f-tel" name="telefon" type="tel" autocomplete="tel" required class="w-full rounded-md border border-neutral-300 px-4 py-3 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30">
+        </div>
+      </div>
+      <div>
+        <label for="f-mail" class="mb-1.5 block text-sm font-semibold">E-Mail</label>
+        <input id="f-mail" name="email" type="email" autocomplete="email" class="w-full rounded-md border border-neutral-300 px-4 py-3 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30">
+      </div>
+      <div>
+        <label for="f-leistung" class="mb-1.5 block text-sm font-semibold">Ihr Anliegen</label>
+        <select id="f-leistung" name="leistung" class="w-full rounded-md border border-neutral-300 bg-white px-4 py-3 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30">
+          <option>Kachelofen oder Kamin</option>
+          <option>Schornstein oder Kaminofen-Anlage</option>
+          <option>Bad oder Fliesen</option>
+          <option>3D-Entwurf</option>
+          <option>Sonstiges</option>
+        </select>
+      </div>
+      <div>
+        <label for="f-msg" class="mb-1.5 block text-sm font-semibold">Ihre Nachricht</label>
+        <textarea id="f-msg" name="nachricht" rows="4" class="w-full rounded-md border border-neutral-300 px-4 py-3 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30" placeholder="Was möchten Sie umsetzen, und wo steht der Raum?"></textarea>
+      </div>
+      <label class="flex items-start gap-3 text-sm text-neutral-700">
+        <input id="f-dsgvo" name="datenschutz" type="checkbox" required class="mt-1 h-4 w-4 accent-brand">
+        <span>Ich habe die <a href="https://ofenbau-lemke.de/datenschutz.htm" target="_blank" rel="noopener" class="font-semibold text-brand underline">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden.</span>
+      </label>
+      <button type="submit" class="w-full rounded-md bg-brand px-6 py-4 text-base font-bold text-white transition hover:-translate-y-0.5 hover:bg-brand-hover sm:w-auto">Anfrage senden</button>
+      <p id="f-status" class="text-sm text-neutral-700" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="bg-ink py-10 text-white/80">
+  <div class="mx-auto flex max-w-6xl flex-col gap-6 px-4 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-6">
+    <div>
+      <p class="font-semibold text-white">Fliesenlegermeister und Ofenbauer Jörg Lemke</p>
+      <p>Wilhelm-Raabe-Straße 11, 04838 Eilenburg · 0160 / 15 40 370</p>
+    </div>
+    <div class="flex gap-6">
+      <a href="https://ofenbau-lemke.de/impressum.htm" class="hover:text-white">Impressum</a>
+      <a href="https://ofenbau-lemke.de/datenschutz.htm" class="hover:text-white">Datenschutz</a>
+      <a href="#top" class="hover:text-white">Nach oben</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Schnellaktion -->
+<a href="tel:+491601540370" class="fixed bottom-4 left-4 right-4 z-40 flex items-center justify-center rounded-md bg-brand py-4 text-base font-bold text-white shadow-2xl lg:hidden" aria-label="Jetzt anrufen">Jetzt anrufen: 0160 / 15 40 370</a>
+
+<script>
+(function () {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+
+  /* Hero: Wörter einzeln einblenden */
+  const h1 = $('h1[data-split]');
+  if (h1) {
+    const words = h1.textContent.trim().split(/\s+/);
+    h1.setAttribute('aria-label', h1.textContent.trim());
+    h1.innerHTML = words.map((w, i) =>
+      `<span class="word" aria-hidden="true" style="transition-delay:${i * 70}ms">${w}</span>`
+    ).join(' ');
+    requestAnimationFrame(() => {
+      document.body.classList.add('loaded');
+      $$('.word', h1).forEach(el => el.classList.add('lit'));
+    });
+    if (reduce) $$('.word', h1).forEach(el => el.style.transition = 'none');
+  }
+
+  /* Reveal beim Scrollen */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+  $$('.reveal').forEach(el => io.observe(el));
+  if (reduce) $$('.reveal').forEach(el => el.classList.add('in'));
+
+  /* Zählende Zahlen */
+  const fmt = (v, d) => v.toFixed(d).replace('.', ',');
+  const cio = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      cio.unobserve(el);
+      const target = parseFloat(el.dataset.count);
+      const dec = parseInt(el.dataset.decimals || '0', 10);
+      if (reduce) { el.textContent = fmt(target, dec); return; }
+      const t0 = performance.now(), dur = 1400;
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / dur);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(target * eased, dec);
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }, { threshold: 0.6 });
+  $$('[data-count]').forEach(el => cio.observe(el));
+
+  /* Scroll: Fortschritt, Header-Schatten, Wort-für-Wort-Statement */
+  const progress = $('#progress');
+  const header = $('#site-header');
+  const statementWords = $$('[data-word]');
+  let ticking = false;
+  function onScroll() {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
+    header.classList.toggle('scrolled', window.scrollY > 10);
+    const vh = window.innerHeight;
+    statementWords.forEach((el, i) => {
+      const r = el.getBoundingClientRect();
+      const lit = reduce || r.top < vh * 0.78 - (i % 4) * 4;
+      el.classList.toggle('lit', lit);
+    });
+    ticking = false;
+  }
+  window.addEventListener('scroll', () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
+
+  /* Ofen-Bildfolge: Scroll steuert das Einzelbild, Anzeige geglättet, Zoom ins Feuer */
+  const fireSec = $('#feuer');
+  const fireCanvas = $('#fire-canvas');
+  if (fireSec && fireCanvas) {
+    const fctx = fireCanvas.getContext('2d');
+    const FN = 150;
+    const fframes = new Array(FN);
+    const fireCap = $('#fire-cap');
+    const fireEnd = $('#fire-end');
+    let fcur = 0, ftarget = 0;
+    for (let i = 0; i < FN; i++) {
+      const im = new Image();
+      im.onload = () => { fframes[i] = im; if (i === Math.round(fcur)) fdraw(); };
+      im.src = 'bilder/ofen-frames/f_' + String(i + 1).padStart(3, '0') + '.jpg';
+    }
+    function fsize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      fireCanvas.width = fireCanvas.clientWidth * dpr;
+      fireCanvas.height = fireCanvas.clientHeight * dpr;
+      fctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      fdraw();
+    }
+    function fdraw() {
+      let img = fframes[Math.round(fcur)];
+      if (!img) { for (let k = Math.round(fcur); k >= 0; k--) { if (fframes[k]) { img = fframes[k]; break; } } }
+      if (!img) return;
+      const w = fireCanvas.clientWidth, h = fireCanvas.clientHeight;
+      const s = Math.max(w / img.width, h / img.height);
+      const dw = img.width * s, dh = img.height * s;
+      fctx.clearRect(0, 0, w, h);
+      fctx.drawImage(img, (w - dw) / 2, (h - dh) / 2, dw, dh);
+    }
+    function fScroll() {
+      const r = fireSec.getBoundingClientRect();
+      const total = fireSec.offsetHeight - window.innerHeight;
+      const p = Math.min(Math.max(-r.top / total, 0), 1);
+      ftarget = reduce ? FN - 1 : p * (FN - 1);
+      fireCap.style.opacity = String(Math.max(0, 1 - p * 6));
+      fireEnd.style.opacity = String(Math.max(0, Math.min(1, (p - 0.8) / 0.2)));
+    }
+    function floop() {
+      const d = ftarget - fcur;
+      if (Math.abs(d) > 0.01) { fcur += d * 0.25; fdraw(); }
+      else if (fcur !== ftarget) { fcur = ftarget; fdraw(); }
+      requestAnimationFrame(floop);
+    }
+    fsize();
+    fScroll();
+    fcur = ftarget;
+    fdraw();
+    addEventListener('scroll', fScroll, { passive: true });
+    addEventListener('resize', () => { fsize(); fScroll(); });
+    requestAnimationFrame(floop);
+  }
+
+  /* Mobiles Menü */
+  const menuBtn = $('#menu-btn');
+  const mobileNav = $('#mobile-nav');
+  menuBtn.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('hidden') === false;
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  $$('#mobile-nav a').forEach(a => a.addEventListener('click', () => {
+    mobileNav.classList.add('hidden');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+
+  /* Projekt-Finder */
+  const finder = $('#finder');
+  const labels = {
+    ofen: 'Kachelofen oder Kamin',
+    schornstein: 'Schornstein oder Kaminofen-Anlage',
+    bad: 'Bad oder Fliesen',
+    unsicher: 'Sonstiges'
+  };
+  const texts = {
+    ofen: 'Für Kachelofen und Kamin planen wir Funktion, Heiztechnik und Design im Gespräch, bevor gebaut wird.',
+    schornstein: 'Schornstein und Ofen gehören zusammen. Wir richten die Anlage nach Ihren Wünschen aus.',
+    bad: 'Für Bad und Fliesen beraten wir bei Material und Details. Auf Wunsch gibt es vorab eine 3D-Badplanung.',
+    unsicher: 'Kein Problem. Im Gespräch klären wir, was zu Ihrem Raum und Ihren Wünschen passt.'
+  };
+  const howTexts = {
+    gespraech: 'Der sinnvollste Start ist ein kurzes Gespräch. Rufen Sie an oder senden Sie eine Anfrage.',
+    entwurf: 'Mit dem 3D-Entwurf sehen Sie das Ergebnis in Ihrem Raum, bevor die Umsetzung beginnt.',
+    angebot: 'Beschreiben Sie Ihr Vorhaben in der Anfrage. Wir melden uns mit den nächsten Schritten.'
+  };
+  const state = { what: null, how: null };
+  function showStep(n) {
+    $$('[data-step]', finder).forEach(s => s.classList.toggle('hidden', s.dataset.step !== String(n)));
+  }
+  function resetOpts(group) { $$('.opt[' + group + ']', finder).forEach(b => b.setAttribute('aria-pressed', 'false')); }
+  $$('[data-what]', finder).forEach(btn => btn.addEventListener('click', () => {
+    resetOpts('data-what');
+    btn.setAttribute('aria-pressed', 'true');
+    state.what = btn.dataset.what;
+    setTimeout(() => showStep(2), reduce ? 0 : 180);
+  }));
+  $$('[data-how]', finder).forEach(btn => btn.addEventListener('click', () => {
+    resetOpts('data-how');
+    btn.setAttribute('aria-pressed', 'true');
+    state.how = btn.dataset.how;
+    $('#finder-result').textContent = 'Empfehlung: ' + labels[state.what];
+    $('#finder-text').textContent = texts[state.what] + ' ' + howTexts[state.how];
+    setTimeout(() => showStep(3), reduce ? 0 : 180);
+  }));
+  $('#finder-back').addEventListener('click', () => showStep(1));
+  $('#finder-reset').addEventListener('click', () => {
+    state.what = null; state.how = null;
+    $$('.opt', finder).forEach(b => b.setAttribute('aria-pressed', 'false'));
+    showStep(1);
+  });
+  $('#finder-send').addEventListener('click', () => {
+    $('#f-leistung').value = labels[state.what];
+    document.getElementById('kontakt').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    $('#f-name').focus({ preventScroll: true });
+  });
+
+  /* Anfrageformular: öffnet das E-Mail-Programm, keine Erfolgsmeldung ohne Versand */
+  const form = $('#anfrage');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const status = $('#f-status');
+    const data = new FormData(form);
+    if (!data.get('name') || !data.get('telefon') || !data.get('datenschutz')) {
+      status.textContent = 'Bitte füllen Sie Name, Telefon und das Datenschutz-Feld aus.';
+      status.className = 'text-sm font-semibold text-brand';
+      return;
+    }
+    const subject = 'Anfrage über die Webseite: ' + data.get('leistung');
+    const body = 'Name: ' + data.get('name') + '\n' +
+      'Telefon: ' + data.get('telefon') + '\n' +
+      'E-Mail: ' + (data.get('email') || '-') + '\n' +
+      'Anliegen: ' + data.get('leistung') + '\n\n' +
+      (data.get('nachricht') || '');
+    window.location.href = 'mailto:ofenbau-lemke@t-online.de?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(body);
+    status.className = 'text-sm text-neutral-700';
+    status.textContent = 'Ihr E-Mail-Programm öffnet sich mit Ihrer Anfrage. Falls nicht, schreiben Sie an ofenbau-lemke@t-online.de oder rufen Sie an.';
+  });
+})();
+</script>
+</body>
+</html>
