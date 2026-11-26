@@ -3,9 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kachelofen, Kamin und Fliesen in Eilenburg | Ofenbau Lemke</title>
-<meta name="description" content="Kachelofen- und Kaminofenbau, Schornsteinbau und Fliesenarbeiten in Eilenburg und Dessau-Roßlau. Fliesenlegermeister und Ofenbauer Jörg Lemke plant jeden Ofen mit Ihnen, auf Wunsch mit 3D-Entwurf.">
+<title>Ofenbauer Eilenburg: Kachelofen, Kaminofen, Fliesen | Lemke</title>
+<meta name="description" content="Ofenbau Lemke in Eilenburg: Kachelofen, Kaminofen, Schornstein und Fliesen. Fliesenlegermeister Jörg Lemke berät persönlich, auch in Dessau-Roßlau.">
 <link rel="canonical" href="https://ofenbau-lemke.de/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Ofenbau Lemke">
+<meta property="og:title" content="Ofenbauer Eilenburg: Kachelofen, Kaminofen, Fliesen | Lemke">
+<meta property="og:description" content="Ofenbau Lemke in Eilenburg: Kachelofen, Kaminofen, Schornstein und Fliesen. Fliesenlegermeister Jörg Lemke berät persönlich, auch in Dessau-Roßlau.">
+<meta property="og:url" content="https://ofenbau-lemke.de/">
+<meta property="og:image" content="https://ofenbau-lemke.de/bilder/startbild.webp">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = {
@@ -26,7 +34,7 @@ tailwind.config = {
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root { --brand: #D9480F; --accent: #EF5919; --ink: #1F1F1F; }
-  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  html { scroll-behavior: smooth; scroll-padding-top: 110px; }
   body { font-family: 'Inter', system-ui, sans-serif; color: var(--ink); background: #fff; overflow-x: hidden; }
 
   /* Scroll-Reveal */
@@ -82,8 +90,12 @@ tailwind.config = {
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "name": "Fliesenlegermeister und Ofenbauer Jörg Lemke",
-  "image": "https://ofenbau-lemke.de/bilder/start.jpg",
+  "@id": "https://ofenbau-lemke.de/#business",
+  "name": "Ofenbau Lemke",
+  "alternateName": "Fliesenlegermeister und Ofenbauer Jörg Lemke",
+  "description": "Ofenbau Lemke in Eilenburg baut und plant Kachelöfen, Kaminöfen und Schornsteinanlagen und führt Fliesenarbeiten aus, in Eilenburg, Dessau-Roßlau und Umgebung.",
+  "image": "https://ofenbau-lemke.de/bilder/startbild.webp",
+  "logo": "https://ofenbau-lemke.de/bilder/logo_neu.webp",
   "telephone": "+49 160 1540370",
   "email": "ofenbau-lemke@t-online.de",
   "address": {
@@ -93,7 +105,95 @@ tailwind.config = {
     "addressLocality": "Eilenburg",
     "addressCountry": "DE"
   },
-  "areaServed": ["Eilenburg", "Dessau-Roßlau"],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Eilenburg"
+    },
+    {
+      "@type": "City",
+      "name": "Dessau-Roßlau"
+    }
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Jörg Lemke",
+    "jobTitle": "Fliesenlegermeister und Ofenbauer"
+  },
+  "knowsAbout": [
+    "Kachelofenbau",
+    "Kaminofenbau",
+    "Schornsteinbau",
+    "Fliesenarbeiten",
+    "Naturstein",
+    "3D-Planung"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Leistungen",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kachelofenbau",
+          "description": "Individuelle Kachelöfen und Speicheröfen, geplant und gebaut nach Ihren Vorstellungen.",
+          "areaServed": [
+            "Eilenburg",
+            "Dessau-Roßlau"
+          ]
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kaminofenbau und Kamine",
+          "description": "Planung und Einbau von Kaminöfen und Kaminen mit passender Verkleidung.",
+          "areaServed": [
+            "Eilenburg",
+            "Dessau-Roßlau"
+          ]
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Schornstein und Kaminofenanlage",
+          "description": "Schornstein und Ofen als abgestimmte Gesamtanlage.",
+          "areaServed": [
+            "Eilenburg",
+            "Dessau-Roßlau"
+          ]
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fliesenarbeiten und Naturstein",
+          "description": "Fliesen und Naturstein für Bad, Wand, Boden und Treppen.",
+          "areaServed": [
+            "Eilenburg",
+            "Dessau-Roßlau"
+          ]
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "3D-Planung",
+          "description": "3D-Entwurf für Ofen, Kamin und Bad vor der Umsetzung.",
+          "areaServed": [
+            "Eilenburg",
+            "Dessau-Roßlau"
+          ]
+        }
+      }
+    ]
+  },
   "url": "https://ofenbau-lemke.de/"
 }
 </script>
@@ -102,11 +202,102 @@ tailwind.config = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Wie läuft ein Auftrag ab?", "acceptedAnswer": { "@type": "Answer", "text": "Am Anfang steht ein Gespräch über Funktion, Design und Raum. Auf Wunsch erstellen wir vorher einen 3D-Entwurf. Gebaut wird erst, wenn Planung und Design festgelegt sind." } },
-    { "@type": "Question", "name": "Kann ich die Planung vorher sehen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Mit der 3D-Planung sehen Sie Kamin, Ofen oder Bad schon vor der Umsetzung in Ihrem eigenen Raum." } },
-    { "@type": "Question", "name": "Was kostet ein Kachelofen?", "acceptedAnswer": { "@type": "Answer", "text": "Das hängt von Größe, Material und Heiztechnik ab. Eine konkrete Summe nennen wir nach dem Gespräch. Rufen Sie an oder senden Sie eine Anfrage." } },
-    { "@type": "Question", "name": "In welchem Gebiet arbeiten Sie?", "acceptedAnswer": { "@type": "Answer", "text": "Eilenburg und Umgebung sowie Dessau-Roßlau und Umgebung. Fragen Sie auch bei anderen Orten gern nach." } },
-    { "@type": "Question", "name": "Machen Sie auch Fliesenarbeiten im Bad?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Wir beraten bei Materialien und Details für Wand, Boden und komplette Bäder." } }
+    {
+      "@type": "Question",
+      "name": "Wer baut Kachelöfen und Kaminöfen in Eilenburg?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ofenbau Lemke in Eilenburg. Fliesenlegermeister und Ofenbauer Jörg Lemke arbeitet seit seiner Lehre 1986 im Kachelofen- und Kaminofenbau. Er plant und baut Öfen und Schornsteinanlagen in Eilenburg, Dessau-Roßlau und Umgebung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bauen Sie auch Kaminöfen und Kamine, nicht nur Kachelöfen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Neben Kachelöfen planen und setzen wir Kaminöfen und Kamine, zum Beispiel mit Glasfront oder Natursteinverkleidung. Den passenden Schornstein bauen wir als Teil der Anlage mit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist besser, Kaminofen oder Kachelofen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Das hängt von Raum, Nutzung und Wunsch ab. Ein Kachelofen, zum Beispiel als Grundofen, wird meist vor Ort gebaut und speichert die Wärme in seiner Masse. Er gibt sie nach dem Heizen noch viele Stunden gleichmäßig ab. Ein Kaminofen ist meist ein Ofen aus Stahl oder Gusseisen, der schnell Wärme abgibt. Welcher besser passt, klären wir im Beratungsgespräch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welcher Ofen speichert die Wärme am besten, und wie lange hält sie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Am besten speichern Öfen mit viel Masse, also Kachelöfen, Grundöfen und Speicheröfen. Sie geben die Wärme nach dem Abbrand viele Stunden lang ab, je nach Bauart und Masse oft bis zu einem halben Tag. Ein Kaminofen aus Stahl speichert dagegen kaum Wärme."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was muss ich bei der Planung eines Kachelofens oder Kaminofens beachten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wichtig sind der Aufstellort, ein passender Schornstein, eine zum Raum passende Heizleistung und ein tragfähiger Untergrund, denn ein Kachelofen ist schwer. Ein zu starker Ofen überhitzt den Raum und wird dann oft gedrosselt, was die Verbrennung verschlechtert. Das klären wir vor dem Bau im Beratungsgespräch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Brauche ich für einen Kaminofen einen Schornstein?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, jeder Kaminofen braucht eine Abgasanlage, also einen geeigneten Schornstein. Ob ein vorhandener Schornstein passt oder ein neuer nötig ist, klären wir bei der Planung. Vor der ersten Nutzung muss der Bezirksschornsteinfeger die Anlage abnehmen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dürfen Kachelöfen und Kaminöfen weiter betrieben werden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, ein pauschales Verbot gibt es nicht. Für Öfen gelten aber Grenzwerte, zum Beispiel für Feinstaub, nach der Bundes-Immissionsschutzverordnung. Neue Öfen müssen sie einhalten, bei älteren Öfen hängt es von Baujahr und Bauart ab. Wir klären das bei der Planung gemeinsam mit dem Bezirksschornsteinfeger."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Muss ich einen neuen Ofen anmelden oder abnehmen lassen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Ein neuer Ofen muss vor der Inbetriebnahme vom Bezirksschornsteinfeger abgenommen werden. Ohne Abnahme darf er nicht in Betrieb genommen werden, sonst kann ein Bußgeld drohen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie heize ich einen Kachelofen oder Kaminofen richtig?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Verbrennen Sie nur trockenes, naturbelassenes Scheitholz mit weniger als 20 Prozent Restfeuchte, zünden Sie von oben an und sorgen Sie für genug Luft. Müll, Papier, Pappe und behandeltes Holz gehören nicht in den Ofen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie läuft ein Auftrag ab?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Am Anfang steht ein Gespräch über Funktion, Design und Raum. Auf Wunsch erstellen wir vorher einen 3D-Entwurf, mit dem Sie Kamin, Ofen oder Bad schon vor der Umsetzung in Ihrem eigenen Raum sehen. Gebaut wird erst, wenn Planung und Design festgelegt sind. Die Planung ist kostenpflichtig und wird bei einem Auftrag als Gutschrift verrechnet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "In welchem Gebiet arbeiten Sie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wir arbeiten in Eilenburg und Umgebung sowie in Dessau-Roßlau und Umgebung. Fragen Sie auch bei anderen Orten gern nach."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Machen Sie auch Fliesenarbeiten, zum Beispiel im Bad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Jörg Lemke ist Fliesenlegermeister. Wir beraten bei Materialien und Details für Wand, Boden und komplette Bäder. Auf Wunsch erstellen wir vorab eine 3D-Badplanung mit Fliesen, Möbeln, Wanne und Dusche."
+      }
+    }
   ]
 }
 </script>
@@ -121,10 +312,11 @@ tailwind.config = {
 <header id="site-header" class="fixed inset-x-0 top-0 z-50 bg-white transition-shadow duration-300">
   <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
     <a href="#top" class="flex items-center gap-3" aria-label="Zur Startseite">
-      <img src="bilder/logo_JL_01.png" alt="Logo Fliesenlegermeister und Ofenbauer Jörg Lemke" width="140" height="87" class="h-11 w-auto">
+      <img src="bilder/logo_neu.webp" alt="Logo Ofenbau Lemke: Fliesen, Platten, Mosaik, Naturstein, Kachelöfen, Kamine" width="1536" height="1024" class="h-16 w-auto sm:h-[4.5rem]">
     </a>
     <nav class="hidden items-center gap-7 text-[15px] font-medium text-neutral-700 lg:flex" aria-label="Hauptmenü">
       <a href="#leistungen" class="hover:text-brand">Leistungen</a>
+      <a href="#planung" class="hover:text-brand">3D-Planung</a>
       <a href="#warum" class="hover:text-brand">Warum wir</a>
       <a href="#referenzen" class="hover:text-brand">Referenzen</a>
       <a href="#bewertungen" class="hover:text-brand">Bewertungen</a>
@@ -134,7 +326,7 @@ tailwind.config = {
       <a href="#kontakt" class="hidden rounded-md border border-brand px-4 py-2.5 text-sm font-semibold text-brand transition hover:bg-brand hover:text-white sm:inline-block">Anfrage senden</a>
       <a href="tel:+491601540370" class="inline-flex items-center gap-2 rounded-md bg-brand px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-hover">
         <svg viewBox="0 0 24 24" class="h-4 w-4 fill-current" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
-        <span class="hidden sm:inline">0160 / 15 40 370</span><span class="sm:hidden">Anrufen</span>
+        <span class="hidden sm:inline">+49 160 / 15 40 370</span><span class="sm:hidden">Anrufen</span>
       </a>
       <button id="menu-btn" class="rounded-md p-2 text-neutral-800 lg:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü öffnen">
         <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -144,6 +336,7 @@ tailwind.config = {
   <nav id="mobile-nav" class="hidden border-t border-neutral-200 bg-white lg:hidden" aria-label="Mobiles Menü">
     <div class="flex flex-col px-4 py-3 text-base font-medium text-neutral-800">
       <a href="#leistungen" class="py-3 border-b border-neutral-100">Leistungen</a>
+      <a href="#planung" class="py-3 border-b border-neutral-100">3D-Planung</a>
       <a href="#warum" class="py-3 border-b border-neutral-100">Warum wir</a>
       <a href="#referenzen" class="py-3 border-b border-neutral-100">Referenzen</a>
       <a href="#bewertungen" class="py-3 border-b border-neutral-100">Bewertungen</a>
@@ -157,20 +350,17 @@ tailwind.config = {
 
 <!-- 1. Hero -->
 <section class="relative isolate flex min-h-[92vh] items-center overflow-hidden pt-24">
-  <img src="bilder/start.jpg" alt="Kachelofen mit Feuer, individuell gebaut von Ofenbau Lemke" class="hero-img absolute inset-0 -z-20 h-full w-full object-cover" style="object-position: 50% 100%">
-  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-black/85 via-black/60 to-black/25"></div>
+  <img src="bilder/startbild.webp" alt="Kachelofen mit roten Kacheln, heller Sitzbank und brennendem Feuer in einem modernen Wohnraum" fetchpriority="high" class="hero-img absolute inset-0 -z-20 h-full w-full object-cover" style="object-position: 50% 60%">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-black/80 via-black/45 to-black/5"></div>
   <div class="mx-auto w-full max-w-6xl px-4 sm:px-6">
     <div class="max-w-2xl text-white">
-      <p class="reveal in mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-medium backdrop-blur">
-        <span class="h-2 w-2 rounded-full bg-accent"></span> Eilenburg und Dessau-Roßlau sowie Umgebung
-      </p>
-      <h1 data-split class="text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">Kachelöfen, Kamine und Fliesenarbeiten in Eilenburg und Dessau-Roßlau</h1>
+      <h1 data-split class="text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">Kachelofen und Kaminofen vom Ofenbauer in Eilenburg und Dessau-Roßlau</h1>
       <p class="reveal d2 mt-6 max-w-xl text-lg leading-relaxed text-white/90">
-        Individuelle Kachelöfen und Kaminöfen, Schornsteinbau und Fliesenarbeiten im Bad. Jede Planung entsteht im persönlichen Gespräch, auf Wunsch mit 3D-Entwurf.
+        Ofenbau Lemke plant und baut Kachelöfen, Kaminöfen und Schornsteinanlagen und führt Fliesenarbeiten aus. Fliesenlegermeister und Ofenbauer Jörg Lemke berät Sie persönlich, auf Wunsch mit 3D-Entwurf.
       </p>
       <div class="reveal d3 mt-9 flex flex-col gap-3 sm:flex-row">
         <a href="tel:+491601540370" class="inline-flex items-center justify-center gap-2 rounded-md bg-brand px-7 py-4 text-base font-semibold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-brand-hover">
-          Jetzt anrufen: 0160 / 15 40 370
+          Jetzt anrufen: +49 160 / 15 40 370
         </a>
         <a href="#kontakt" class="inline-flex items-center justify-center rounded-md border-2 border-white/80 px-7 py-4 text-base font-semibold text-white transition hover:-translate-y-0.5 hover:bg-white hover:text-ink">
           Anfrage senden
@@ -184,20 +374,20 @@ tailwind.config = {
 <section class="border-b border-neutral-200 bg-white">
   <div class="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-4 py-10 text-center sm:px-6 lg:grid-cols-4">
     <div class="reveal">
-      <p class="text-4xl font-extrabold text-brand"><span data-count="4.6" data-decimals="1">4,6</span></p>
+      <p class="text-4xl font-extrabold text-brand"><span class="text-yellow-400" aria-hidden="true">★</span> <span data-count="4.6" data-decimals="1">4,6</span></p>
       <p class="mt-1 text-sm text-neutral-600">Sterne bei Google</p>
     </div>
     <div class="reveal d1">
-      <p class="text-4xl font-extrabold text-brand"><span data-count="9" data-decimals="0">9</span></p>
+      <p class="text-4xl font-extrabold text-brand"><span data-count="10" data-decimals="0">10</span></p>
       <p class="mt-1 text-sm text-neutral-600">Google-Rezensionen</p>
     </div>
     <div class="reveal d2">
-      <p class="text-4xl font-extrabold text-brand">Meister</p>
-      <p class="mt-1 text-sm text-neutral-600">Fliesenlegermeister und Ofenbauer</p>
+      <p class="text-4xl font-extrabold text-brand">1986</p>
+      <p class="mt-1 text-sm text-neutral-600">Beginn der Lehre, traditionelles Kachelofenhandwerk</p>
     </div>
     <div class="reveal d3">
-      <p class="text-4xl font-extrabold text-brand">2</p>
-      <p class="mt-1 text-sm text-neutral-600">Gewerke aus einer Hand: Ofen und Fliesen</p>
+      <p class="text-4xl font-extrabold text-brand">3</p>
+      <p class="mt-1 text-sm text-neutral-600">Leistungen aus einer Hand: Ofen, Schornstein, Fliesen</p>
     </div>
   </div>
 </section>
@@ -215,23 +405,15 @@ tailwind.config = {
 <!-- 3. Laufband (Widget) -->
 <section class="marquee overflow-hidden bg-ink py-5 text-white" aria-label="Leistungen im Überblick">
   <div class="marquee-track text-lg font-semibold uppercase tracking-wide">
-    <div class="flex shrink-0 items-center gap-10 pr-10" data-band>
-      <span>Kachelofenbau</span><span class="text-accent">•</span>
-      <span>Kaminofenbau</span><span class="text-accent">•</span>
-      <span>Schornsteinbau</span><span class="text-accent">•</span>
-      <span>Fliesenarbeiten</span><span class="text-accent">•</span>
-      <span>Naturstein</span><span class="text-accent">•</span>
-      <span>Badgestaltung</span><span class="text-accent">•</span>
-      <span>3D-Planung</span><span class="text-accent">•</span>
+    <div class="flex shrink-0 items-center">
+      <div class="flex shrink-0 items-center gap-10 pr-10" data-band><span>Kachelofenbau</span><span class="text-accent">•</span><span>Kaminofenbau</span><span class="text-accent">•</span><span>Schornsteinbau</span><span class="text-accent">•</span><span>Fliesenarbeiten</span><span class="text-accent">•</span></div>
+      <div class="flex shrink-0 items-center gap-10 pr-10" aria-hidden="true"><span>Kachelofenbau</span><span class="text-accent">•</span><span>Kaminofenbau</span><span class="text-accent">•</span><span>Schornsteinbau</span><span class="text-accent">•</span><span>Fliesenarbeiten</span><span class="text-accent">•</span></div>
+      <div class="flex shrink-0 items-center gap-10 pr-10" aria-hidden="true"><span>Kachelofenbau</span><span class="text-accent">•</span><span>Kaminofenbau</span><span class="text-accent">•</span><span>Schornsteinbau</span><span class="text-accent">•</span><span>Fliesenarbeiten</span><span class="text-accent">•</span></div>
     </div>
-    <div class="flex shrink-0 items-center gap-10 pr-10" aria-hidden="true">
-      <span>Kachelofenbau</span><span class="text-accent">•</span>
-      <span>Kaminofenbau</span><span class="text-accent">•</span>
-      <span>Schornsteinbau</span><span class="text-accent">•</span>
-      <span>Fliesenarbeiten</span><span class="text-accent">•</span>
-      <span>Naturstein</span><span class="text-accent">•</span>
-      <span>Badgestaltung</span><span class="text-accent">•</span>
-      <span>3D-Planung</span><span class="text-accent">•</span>
+    <div class="flex shrink-0 items-center" aria-hidden="true">
+      <div class="flex shrink-0 items-center gap-10 pr-10" aria-hidden="true"><span>Kachelofenbau</span><span class="text-accent">•</span><span>Kaminofenbau</span><span class="text-accent">•</span><span>Schornsteinbau</span><span class="text-accent">•</span><span>Fliesenarbeiten</span><span class="text-accent">•</span></div>
+      <div class="flex shrink-0 items-center gap-10 pr-10" aria-hidden="true"><span>Kachelofenbau</span><span class="text-accent">•</span><span>Kaminofenbau</span><span class="text-accent">•</span><span>Schornsteinbau</span><span class="text-accent">•</span><span>Fliesenarbeiten</span><span class="text-accent">•</span></div>
+      <div class="flex shrink-0 items-center gap-10 pr-10" aria-hidden="true"><span>Kachelofenbau</span><span class="text-accent">•</span><span>Kaminofenbau</span><span class="text-accent">•</span><span>Schornsteinbau</span><span class="text-accent">•</span><span>Fliesenarbeiten</span><span class="text-accent">•</span></div>
     </div>
   </div>
 </section>
@@ -240,12 +422,12 @@ tailwind.config = {
 <section id="leistungen" class="bg-white py-20 sm:py-28">
   <div class="mx-auto max-w-6xl px-4 sm:px-6">
     <div class="reveal max-w-3xl">
-      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Kachelöfen, Kamine, Schornsteine und Fliesen aus einer Hand</h2>
-      <p class="mt-5 text-lg leading-relaxed text-neutral-600">Ein Ofen ist ein Stück Wohnkultur und soll zu Ihrem Haus passen. Deshalb planen wir jede Anlage und jedes Bad mit Ihnen, bevor gebaut wird.</p>
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Kachelofen, Kaminofen, Schornstein und Fliesen aus einer Hand</h2>
+      <p class="mt-5 text-lg leading-relaxed text-neutral-600">Ein Ofen ist ein Stück Wohnkultur und soll zu Ihrem Haus passen. Deshalb planen wir jede Anlage und jedes Bad mit Ihnen, bevor gebaut wird. Wir arbeiten in Eilenburg und Umgebung sowie in Dessau-Roßlau und Umgebung.</p>
     </div>
 
     <!-- Leistung 1 -->
-    <div class="mt-16 grid items-center gap-10 md:grid-cols-2 md:gap-14">
+    <div id="kachelofen-kaminofen" class="mt-16 grid items-center gap-10 md:grid-cols-2 md:gap-14">
       <div class="reveal zoom-wrap overflow-hidden rounded-lg shadow-xl">
         <div class="grid grid-cols-2 gap-3">
           <img src="bilder/ofen_neu_01.jpg" alt="Kachelofen mit grüner Kachelverkleidung und Feuerraum, Ofenbau Lemke" loading="lazy" class="h-64 w-full object-cover sm:h-72">
@@ -253,22 +435,23 @@ tailwind.config = {
         </div>
       </div>
       <div class="reveal d1">
-        <h3 class="text-2xl font-bold sm:text-3xl">Kachelöfen und Kamine nach Ihren Vorstellungen</h3>
-        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Ein Kachelofen vermittelt ein besonderes Flair. Funktion, Heiztechnik, Form und Farbe stimmen wir im Gespräch auf Ihre Ansprüche ab. Ob Kacheln, Naturstein, Marmor oder Speckstein: Jeder Ofen wird ein Unikat, das zu Ihrem Raum passt.</p>
+        <h3 class="text-2xl font-bold sm:text-3xl">Kachelofen und Kaminofen nach Ihren Vorstellungen</h3>
+        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Ob Kachelofen, Speicherofen, Kamin oder Kaminofen: Funktion, Heiztechnik, Form und Farbe stimmen wir im Gespräch auf Ihren Raum und Ihre Ansprüche ab. Ein Kachelofen speichert die Wärme und gibt sie lange und gleichmäßig ab, ein Kaminofen sorgt schnell für Wärme. Ob Kacheln, Naturstein, Marmor oder Speckstein: Jeder Ofen wird ein Unikat.</p>
         <ul class="mt-6 grid gap-3 text-neutral-800 sm:grid-cols-2">
           <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Kachelofen mit Sitzbank</li>
           <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Kaminofen mit Glasfront</li>
-          <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Materialien nach Wahl</li>
+          <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Speicherofen und Panoramakamin</li>
           <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-brand"></span>Planung vor dem Bau</li>
         </ul>
       </div>
     </div>
 
     <!-- Leistung 2 -->
-    <div class="mt-20 grid items-center gap-10 md:grid-cols-2 md:gap-14">
+    <div id="schornstein" class="mt-20 grid items-center gap-10 md:grid-cols-2 md:gap-14">
       <div class="reveal order-2 md:order-1">
-        <h3 class="text-2xl font-bold sm:text-3xl">Schornstein und Kaminofen-Anlagen nach Wunsch</h3>
-        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Schornstein und Ofen gehören zusammen. Wir richten die gesamte Anlage nach Ihren Wünschen und Vorstellungen aus, vom Schornstein bis zum fertigen Kaminofen im Raum.</p>
+        <h3 class="text-2xl font-bold sm:text-3xl">Schornstein und Kaminofenanlage nach Wunsch</h3>
+        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Ein Kaminofen braucht einen passenden Schornstein. Deshalb planen wir Schornstein und Ofen zusammen und richten die gesamte Anlage nach Ihren Wünschen aus, vom Schornstein bis zum fertigen Kaminofen im Raum.</p>
+        <p class="mt-4 text-neutral-600">Vor der ersten Nutzung muss der Bezirksschornsteinfeger die Anlage abnehmen.</p>
         <a href="#kontakt" class="mt-7 inline-flex items-center gap-2 font-semibold text-brand hover:underline">Zur Anfrage <span aria-hidden="true">→</span></a>
       </div>
       <div class="reveal d1 zoom-wrap order-1 overflow-hidden rounded-lg shadow-xl md:order-2">
@@ -280,7 +463,7 @@ tailwind.config = {
     </div>
 
     <!-- Leistung 3 -->
-    <div class="mt-20 grid items-center gap-10 md:grid-cols-2 md:gap-14">
+    <div id="fliesen" class="mt-20 grid items-center gap-10 md:grid-cols-2 md:gap-14">
       <div class="reveal zoom-wrap overflow-hidden rounded-lg shadow-xl">
         <div class="grid grid-cols-2 gap-3">
           <img src="bilder/fliesen_neu_05.jpg" alt="Modernes Bad mit Badewanne und warmen Wandfliesen" loading="lazy" class="h-64 w-full object-cover sm:h-72">
@@ -288,57 +471,94 @@ tailwind.config = {
         </div>
       </div>
       <div class="reveal d1">
-        <h3 class="text-2xl font-bold sm:text-3xl">Fliesen, Naturstein und Badgestaltung</h3>
-        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Wand, Boden oder ein komplettes Bad: Wir beraten Sie bei der Auswahl der Materialien und geben Hinweise zur Umsetzung. Sie entscheiden, ob Fliesen, Naturstein oder ein anderes Material es werden.</p>
+        <h3 class="text-2xl font-bold sm:text-3xl">Fliesen, Naturstein und Badgestaltung vom Fliesenlegermeister</h3>
+        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Jörg Lemke ist Fliesenlegermeister und fliest Bad, Wand, Boden und Treppen. Wir beraten Sie bei der Auswahl der Materialien und geben Hinweise zur Umsetzung. Sie entscheiden, ob Fliesen, Naturstein oder ein anderes Material es werden.</p>
         <p class="mt-4 text-neutral-600">Auf Wunsch erstellen wir vorab eine 3D-Badplanung mit Fliesen, Möbeln, Wanne und Dusche.</p>
+        <a href="#planung" class="mt-5 inline-flex items-center gap-2 font-semibold text-brand hover:underline">Mehr zur 3D-Planung <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 5. Widget: Projekt-Finder -->
-<section class="bg-neutral-100 py-20 sm:py-24" aria-labelledby="finder-h">
-  <div class="mx-auto max-w-4xl px-4 sm:px-6">
-    <div class="reveal text-center">
-      <h2 id="finder-h" class="text-3xl font-extrabold tracking-tight sm:text-4xl">Welches Projekt passt zu Ihnen?</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-lg text-neutral-600">Zwei kurze Fragen. Sie bekommen eine erste Einschätzung und können das Anliegen direkt an uns senden.</p>
+<!-- 4b. 3D-Planung -->
+<section id="planung" class="bg-neutral-100 py-20 sm:py-28">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="reveal max-w-3xl">
+      <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">3D-Planung: Ihren Ofen und Ihr Bad vor dem Bau sehen</h2>
+      <p class="mt-5 text-lg leading-relaxed text-neutral-600">Auf Wunsch erstellen wir vor dem Bau einen 3D-Entwurf. So sehen Sie Form, Farbe und Material schon vorher in Ihrem eigenen Raum und können Änderungen besprechen, bevor gebaut wird.</p>
+      <p class="mt-4 text-neutral-600">Die Planung ist kostenpflichtig und wird bei einem Auftrag als Gutschrift verrechnet.</p>
     </div>
 
-    <div id="finder" class="reveal mt-10 rounded-xl bg-white p-6 shadow-lg sm:p-10">
-      <!-- Schritt 1 -->
-      <div data-step="1">
-        <p class="text-sm font-semibold text-brand">Frage 1 von 2</p>
-        <p class="mt-1 text-xl font-bold">Was möchten Sie planen?</p>
-        <div class="mt-5 grid gap-3 sm:grid-cols-2">
-          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-what="ofen" aria-pressed="false">Kachelofen oder Kamin</button>
-          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-what="schornstein" aria-pressed="false">Schornstein oder Kaminofen-Anlage</button>
-          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-what="bad" aria-pressed="false">Bad oder Fliesen</button>
-          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-what="unsicher" aria-pressed="false">Ich bin mir noch unsicher</button>
-        </div>
+    <div class="mt-12 grid gap-6 sm:grid-cols-3">
+      <div class="reveal rounded-xl bg-white p-7 shadow-sm">
+        <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-lg font-extrabold">1</span></div>
+        <h3 class="text-lg font-bold">Gespräch</h3>
+        <p class="mt-2 text-neutral-600">Wir klären gemeinsam Funktion, Design und Raum.</p>
       </div>
+      <div class="reveal d1 rounded-xl bg-white p-7 shadow-sm">
+        <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-lg font-extrabold">2</span></div>
+        <h3 class="text-lg font-bold">3D-Entwurf</h3>
+        <p class="mt-2 text-neutral-600">Sie sehen Ofen, Kamin oder Bad in Ihrem eigenen Raum.</p>
+      </div>
+      <div class="reveal d2 rounded-xl bg-white p-7 shadow-sm">
+        <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-lg font-extrabold">3</span></div>
+        <h3 class="text-lg font-bold">Festlegen und bauen</h3>
+        <p class="mt-2 text-neutral-600">Gebaut wird erst, wenn Planung und Design feststehen.</p>
+      </div>
+    </div>
 
-      <!-- Schritt 2 -->
-      <div data-step="2" class="hidden">
-        <p class="text-sm font-semibold text-brand">Frage 2 von 2</p>
-        <p class="mt-1 text-xl font-bold">Wie soll es weitergehen?</p>
-        <div class="mt-5 grid gap-3 sm:grid-cols-3">
-          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-how="gespraech" aria-pressed="false">Erst beraten lassen</button>
-          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-how="entwurf" aria-pressed="false">Mit 3D-Entwurf starten</button>
-          <button type="button" class="opt rounded-lg border-2 border-neutral-200 px-5 py-4 text-left font-semibold transition hover:border-brand" data-how="angebot" aria-pressed="false">Konkrete Anfrage stellen</button>
-        </div>
-        <button type="button" id="finder-back" class="mt-5 text-sm font-semibold text-neutral-600 underline underline-offset-4 hover:text-brand">Zurück</button>
+    <div class="mt-20">
+      <div class="reveal max-w-3xl">
+        <h3 class="text-2xl font-bold sm:text-3xl">3D-Entwürfe für Kachelofen, Kamin und Speicherofen</h3>
+        <p class="mt-4 text-lg leading-relaxed text-neutral-600">Beispiele aus unseren Planungen: vom Kachelofen mit Sitzbank über den Eckkamin bis zum Panoramakamin.</p>
       </div>
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <figure class="reveal  zoom-wrap overflow-hidden rounded-lg bg-white shadow-md">
+          <img src="bilder/planung/kachelofen.webp" alt="3D-Entwurf eines Kachelofens mit grüner Kachelverkleidung und Kamineinsatz im Wohnraum" loading="lazy" class="h-56 w-full object-cover sm:h-64">
+          <figcaption class="px-4 py-3 text-sm font-semibold text-neutral-700">Kachelofen mit Kamineinsatz</figcaption>
+        </figure>
+        <figure class="reveal d1 zoom-wrap overflow-hidden rounded-lg bg-white shadow-md">
+          <img src="bilder/planung/kachelofen-sitzbank.webp" alt="3D-Entwurf eines Kachelofens mit Sitzbank in einem Wohnzimmer" loading="lazy" class="h-56 w-full object-cover sm:h-64">
+          <figcaption class="px-4 py-3 text-sm font-semibold text-neutral-700">Kachelofen mit Sitzbank</figcaption>
+        </figure>
+        <figure class="reveal d2 zoom-wrap overflow-hidden rounded-lg bg-white shadow-md">
+          <img src="bilder/planung/eckkamin.webp" alt="3D-Entwurf eines Eckkamins mit Sichtfenster und Holzfußboden" loading="lazy" class="h-56 w-full object-cover sm:h-64">
+          <figcaption class="px-4 py-3 text-sm font-semibold text-neutral-700">Eckkamin</figcaption>
+        </figure>
+        <figure class="reveal  zoom-wrap overflow-hidden rounded-lg bg-white shadow-md">
+          <img src="bilder/planung/panoramakamin.webp" alt="3D-Entwurf eines Panoramakamins mit Glasfront in einem hellen Wohnraum" loading="lazy" class="h-56 w-full object-cover sm:h-64">
+          <figcaption class="px-4 py-3 text-sm font-semibold text-neutral-700">Panoramakamin</figcaption>
+        </figure>
+        <figure class="reveal d1 zoom-wrap overflow-hidden rounded-lg bg-white shadow-md">
+          <img src="bilder/planung/speicherofen-1.webp" alt="3D-Entwurf eines weißen Speicherofens mit Holzlege" loading="lazy" class="h-56 w-full object-cover sm:h-64">
+          <figcaption class="px-4 py-3 text-sm font-semibold text-neutral-700">Speicherofen mit Holzlege</figcaption>
+        </figure>
+        <figure class="reveal d2 zoom-wrap overflow-hidden rounded-lg bg-white shadow-md">
+          <img src="bilder/planung/speicherofen-2.webp" alt="3D-Entwurf eines weißen Speicherofens mit dunkler Abdeckplatte" loading="lazy" class="h-56 w-full object-cover sm:h-64">
+          <figcaption class="px-4 py-3 text-sm font-semibold text-neutral-700">Speicherofen</figcaption>
+        </figure>
+      </div>
+    </div>
 
-      <!-- Ergebnis -->
-      <div data-step="3" class="hidden" aria-live="polite">
-        <p class="text-sm font-semibold text-brand">Ihre erste Einschätzung</p>
-        <p id="finder-result" class="mt-2 text-xl font-bold"></p>
-        <p id="finder-text" class="mt-3 text-neutral-600"></p>
-        <div class="mt-7 flex flex-col gap-3 sm:flex-row">
-          <button type="button" id="finder-send" class="rounded-md bg-brand px-6 py-3.5 font-semibold text-white transition hover:bg-brand-hover">Anfrage zu diesem Anliegen öffnen</button>
-          <button type="button" id="finder-reset" class="rounded-md border-2 border-neutral-300 px-6 py-3.5 font-semibold text-neutral-700 transition hover:border-brand hover:text-brand">Neu starten</button>
-        </div>
+    <div class="mt-16">
+      <div class="reveal max-w-3xl">
+        <h3 class="text-xl font-bold sm:text-2xl">Planung und Ergebnis beim Bad</h3>
+        <p class="mt-3 text-neutral-600">Links der 3D-Entwurf, rechts das ausgeführte Bad mit den farbigen Fliesen.</p>
       </div>
+      <div class="mt-6 grid max-w-3xl gap-4 sm:grid-cols-2">
+        <figure class="reveal zoom-wrap overflow-hidden rounded-lg bg-white shadow-md">
+          <img src="bilder/planung/bad-3d-ansicht.webp" alt="3D-Entwurf eines Bades mit Badewanne, Waschtisch, Heizkörper und bunten Zementfliesen" loading="lazy" class="h-48 w-full object-cover sm:h-56">
+          <figcaption class="px-4 py-3 text-sm font-semibold text-neutral-700">3D-Entwurf</figcaption>
+        </figure>
+        <figure class="reveal d1 zoom-wrap overflow-hidden rounded-lg bg-white shadow-md">
+          <img src="bilder/fliesen_neu_02.jpg" alt="Ausgeführtes Bad mit Badewanne, Heizkörper und bunten Bodenfliesen" loading="lazy" class="h-48 w-full object-cover sm:h-56">
+          <figcaption class="px-4 py-3 text-sm font-semibold text-neutral-700">Ausgeführtes Bad</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="reveal mt-14 text-center">
+      <a href="#kontakt" class="inline-flex items-center justify-center rounded-md bg-brand px-7 py-4 text-base font-semibold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-brand-hover">3D-Entwurf anfragen</a>
     </div>
   </div>
 </section>
@@ -366,8 +586,8 @@ tailwind.config = {
     <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
       <div class="reveal lift rounded-xl border border-neutral-200 bg-white p-7">
         <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-xl font-extrabold">1</span></div>
-        <h3 class="text-lg font-bold">Meisterbetrieb mit zwei Gewerken</h3>
-        <p class="mt-3 text-neutral-600">Fliesenlegermeister und Ofenbauer in einer Hand. Ofen und Fliesen lassen sich so gut aufeinander abstimmen.</p>
+        <h3 class="text-lg font-bold">Meisterhandwerk mit Erfahrung seit 1986</h3>
+        <p class="mt-3 text-neutral-600">Fliesenlegermeister mit Erfahrung im Kachelofen- und Kaminofenbau. Ofen und Fliesen lassen sich so gut aufeinander abstimmen.</p>
       </div>
       <div class="reveal d1 lift rounded-xl border border-neutral-200 bg-white p-7">
         <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-brand-soft text-brand"><span class="text-xl font-extrabold">2</span></div>
@@ -419,33 +639,21 @@ tailwind.config = {
     <p id="statement" class="text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl">
       <span class="word" data-word>Mit</span> <span class="word" data-word>gesunder</span> <span class="word" data-word>Wärme</span> <span class="word" data-word>leben.</span>
     </p>
-    <p class="reveal mx-auto mt-8 max-w-2xl text-lg text-white/75">Individuell und exklusiv gebaut, vom Kachelofen über den Kamin bis zum Schornstein.</p>
+    <p class="reveal mx-auto mt-8 max-w-2xl text-lg text-white/75">Individuell und exklusiv gebaut, vom Kachelofen über den Kaminofen bis zum Schornstein.</p>
   </div>
 </section>
 
 <!-- 10. Über uns -->
 <section id="ueber-uns" class="bg-white py-20 sm:py-28">
-  <div class="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:items-start">
+  <div class="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:items-center">
     <div class="reveal">
       <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Jörg Lemke, Fliesenlegermeister und Ofenbauer aus Eilenburg</h2>
-      <p class="mt-6 text-lg leading-relaxed text-neutral-600">Ich bin Fliesenlegermeister und Ofenbauer. Ich berate Sie persönlich, erstelle auf Wunsch Ihren 3D-Entwurf und begleite die Umsetzung von der ersten Idee bis zum fertigen Ergebnis.</p>
+      <p class="mt-6 text-lg leading-relaxed text-neutral-600">Ich bin Fliesenlegermeister und arbeite seit meiner Lehre 1986 im Kachelofen- und Kaminofenbau. Ich berate Sie persönlich, erstelle auf Wunsch Ihren 3D-Entwurf und begleite die Umsetzung von der ersten Idee bis zum fertigen Ergebnis.</p>
       <p class="mt-4 text-lg leading-relaxed text-neutral-600">Gern gebe ich Ihnen nützliche Hinweise und Tipps, damit Ihr Ofen oder Ihr Bad genau so wird, wie Sie es sich vorstellen.</p>
     </div>
-    <div class="reveal d1 grid gap-4">
-      <img src="bilder/google_09.jpg" alt="Handwerker bei der Arbeit an einer Wand mit Absauggerät" loading="lazy" class="h-64 w-full rounded-xl object-cover object-top">
-      <div class="lift rounded-xl bg-neutral-100 p-6">
-        <p class="font-bold">Handwerksmeister</p>
-        <p class="mt-1 text-neutral-600">Fliesenlegermeister und Ofenbauer, Meisterbetrieb in der Bundesrepublik Deutschland.</p>
-      </div>
-      <div class="lift rounded-xl bg-neutral-100 p-6">
-        <p class="font-bold">Kachelofen, Kamin und Fliesen</p>
-        <p class="mt-1 text-neutral-600">Ofenbau und Fliesenarbeiten, beides aus einer Hand.</p>
-      </div>
-      <div class="lift rounded-xl bg-neutral-100 p-6">
-        <p class="font-bold">Eilenburg</p>
-        <p class="mt-1 text-neutral-600">Wilhelm-Raabe-Straße 11, 04838 Eilenburg. Einsatzgebiet Eilenburg und Umgebung sowie Dessau-Roßlau und Umgebung.</p>
-      </div>
-    </div>
+    <figure class="reveal d1 mx-auto w-full max-w-md">
+      <img src="bilder/joerg-lemke.webp" alt="Jörg Lemke beim Setzen eines Kachelofens mit grünen Kacheln" width="1100" height="1467" loading="lazy" class="h-auto w-full rounded-xl shadow-xl">
+    </figure>
   </div>
 </section>
 
@@ -460,7 +668,7 @@ tailwind.config = {
         <span class="text-4xl font-extrabold text-brand">4,6</span>
         <div>
           <p class="text-amber-500" aria-label="4,6 von 5 Sternen">★★★★★</p>
-          <p class="text-sm text-neutral-600">aus 9 Rezensionen bei Google</p>
+          <p class="text-sm text-neutral-600">aus 10 Rezensionen bei Google</p>
         </div>
       </div>
     </div>
@@ -492,27 +700,55 @@ tailwind.config = {
 <!-- 12. FAQ -->
 <section id="faq" class="bg-white py-20 sm:py-28">
   <div class="mx-auto max-w-3xl px-4 sm:px-6">
-    <h2 class="reveal text-center text-3xl font-extrabold tracking-tight sm:text-4xl">Häufige Fragen zu Kachelofen, Kamin und Fliesen</h2>
+    <h2 class="reveal text-center text-3xl font-extrabold tracking-tight sm:text-4xl">Häufige Fragen zu Kachelofen, Kaminofen und Fliesen</h2>
     <div class="mt-12 divide-y divide-neutral-200 rounded-xl border border-neutral-200">
       <details class="reveal group p-6" open>
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Wer baut Kachelöfen und Kaminöfen in Eilenburg?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Ofenbau Lemke in Eilenburg. Fliesenlegermeister und Ofenbauer Jörg Lemke arbeitet seit seiner Lehre 1986 im Kachelofen- und Kaminofenbau. Er plant und baut Öfen und Schornsteinanlagen in Eilenburg, Dessau-Roßlau und Umgebung.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Bauen Sie auch Kaminöfen und Kamine, nicht nur Kachelöfen?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Ja. Neben Kachelöfen planen und setzen wir Kaminöfen und Kamine, zum Beispiel mit Glasfront oder Natursteinverkleidung. Den passenden Schornstein bauen wir als Teil der Anlage mit.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Was ist besser, Kaminofen oder Kachelofen?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Das hängt von Raum, Nutzung und Wunsch ab. Ein Kachelofen, zum Beispiel als Grundofen, wird meist vor Ort gebaut und speichert die Wärme in seiner Masse. Er gibt sie nach dem Heizen noch viele Stunden gleichmäßig ab. Ein Kaminofen ist meist ein Ofen aus Stahl oder Gusseisen, der schnell Wärme abgibt. Welcher besser passt, klären wir im Beratungsgespräch.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Welcher Ofen speichert die Wärme am besten, und wie lange hält sie?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Am besten speichern Öfen mit viel Masse, also Kachelöfen, Grundöfen und Speicheröfen. Sie geben die Wärme nach dem Abbrand viele Stunden lang ab, je nach Bauart und Masse oft bis zu einem halben Tag. Ein Kaminofen aus Stahl speichert dagegen kaum Wärme.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Was muss ich bei der Planung eines Kachelofens oder Kaminofens beachten?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Wichtig sind der Aufstellort, ein passender Schornstein, eine zum Raum passende Heizleistung und ein tragfähiger Untergrund, denn ein Kachelofen ist schwer. Ein zu starker Ofen überhitzt den Raum und wird dann oft gedrosselt, was die Verbrennung verschlechtert. Das klären wir vor dem Bau im Beratungsgespräch.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Brauche ich für einen Kaminofen einen Schornstein?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Ja, jeder Kaminofen braucht eine Abgasanlage, also einen geeigneten Schornstein. Ob ein vorhandener Schornstein passt oder ein neuer nötig ist, klären wir bei der Planung. Vor der ersten Nutzung muss der Bezirksschornsteinfeger die Anlage abnehmen.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Dürfen Kachelöfen und Kaminöfen weiter betrieben werden?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Ja, ein pauschales Verbot gibt es nicht. Für Öfen gelten aber Grenzwerte, zum Beispiel für Feinstaub, nach der Bundes-Immissionsschutzverordnung. Neue Öfen müssen sie einhalten, bei älteren Öfen hängt es von Baujahr und Bauart ab. Wir klären das bei der Planung gemeinsam mit dem Bezirksschornsteinfeger.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Muss ich einen neuen Ofen anmelden oder abnehmen lassen?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Ja. Ein neuer Ofen muss vor der Inbetriebnahme vom Bezirksschornsteinfeger abgenommen werden. Ohne Abnahme darf er nicht in Betrieb genommen werden, sonst kann ein Bußgeld drohen.</p>
+      </details>
+      <details class="reveal p-6">
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Wie heize ich einen Kachelofen oder Kaminofen richtig?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Verbrennen Sie nur trockenes, naturbelassenes Scheitholz mit weniger als 20 Prozent Restfeuchte, zünden Sie von oben an und sorgen Sie für genug Luft. Müll, Papier, Pappe und behandeltes Holz gehören nicht in den Ofen.</p>
+      </details>
+      <details class="reveal p-6">
         <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Wie läuft ein Auftrag ab?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
-        <p class="mt-4 leading-relaxed text-neutral-600">Am Anfang steht ein Gespräch über Funktion, Design und Raum. Auf Wunsch erstellen wir vorher einen 3D-Entwurf. Gebaut wird erst, wenn Planung und Design festgelegt sind.</p>
-      </details>
-      <details class="reveal p-6">
-        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Kann ich die Planung vorher sehen?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
-        <p class="mt-4 leading-relaxed text-neutral-600">Ja. Mit der 3D-Planung sehen Sie Kamin, Ofen oder Bad schon vor der Umsetzung in Ihrem eigenen Raum.</p>
-      </details>
-      <details class="reveal p-6">
-        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Was kostet ein Kachelofen?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
-        <p class="mt-4 leading-relaxed text-neutral-600">Das hängt von Größe, Material und Heiztechnik ab. Eine konkrete Summe nennen wir nach dem Gespräch. Rufen Sie an oder senden Sie eine Anfrage.</p>
+        <p class="mt-4 leading-relaxed text-neutral-600">Am Anfang steht ein Gespräch über Funktion, Design und Raum. Auf Wunsch erstellen wir vorher einen 3D-Entwurf, mit dem Sie Kamin, Ofen oder Bad schon vor der Umsetzung in Ihrem eigenen Raum sehen. Gebaut wird erst, wenn Planung und Design festgelegt sind. Die Planung ist kostenpflichtig und wird bei einem Auftrag als Gutschrift verrechnet.</p>
       </details>
       <details class="reveal p-6">
         <summary class="flex items-center justify-between gap-4 text-lg font-semibold">In welchem Gebiet arbeiten Sie?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
-        <p class="mt-4 leading-relaxed text-neutral-600">Eilenburg und Umgebung sowie Dessau-Roßlau und Umgebung. Fragen Sie auch bei anderen Orten gern nach.</p>
+        <p class="mt-4 leading-relaxed text-neutral-600">Wir arbeiten in Eilenburg und Umgebung sowie in Dessau-Roßlau und Umgebung. Fragen Sie auch bei anderen Orten gern nach.</p>
       </details>
       <details class="reveal p-6">
-        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Machen Sie auch Fliesenarbeiten im Bad?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
-        <p class="mt-4 leading-relaxed text-neutral-600">Ja. Wir beraten bei Materialien und Details für Wand, Boden und komplette Bäder.</p>
+        <summary class="flex items-center justify-between gap-4 text-lg font-semibold">Machen Sie auch Fliesenarbeiten, zum Beispiel im Bad?<span class="chev text-2xl text-brand" aria-hidden="true">+</span></summary>
+        <p class="mt-4 leading-relaxed text-neutral-600">Ja. Jörg Lemke ist Fliesenlegermeister. Wir beraten bei Materialien und Details für Wand, Boden und komplette Bäder. Auf Wunsch erstellen wir vorab eine 3D-Badplanung mit Fliesen, Möbeln, Wanne und Dusche.</p>
       </details>
     </div>
   </div>
@@ -526,20 +762,11 @@ tailwind.config = {
       <div class="mt-8 space-y-6 text-neutral-800">
         <div>
           <p class="font-bold">Telefon</p>
-          <a href="tel:+491601540370" class="text-lg font-semibold text-brand hover:underline">0160 / 15 40 370</a>
+          <a href="tel:+491601540370" class="text-lg font-semibold text-brand hover:underline">+49 160 / 15 40 370</a>
         </div>
         <div>
           <p class="font-bold">E-Mail</p>
           <a href="mailto:ofenbau-lemke@t-online.de" class="text-lg font-semibold text-brand hover:underline">ofenbau-lemke@t-online.de</a>
-        </div>
-        <div>
-          <p class="font-bold">Anschrift</p>
-          <p class="text-neutral-700">Fliesenlegermeister und Ofenbauer Jörg Lemke<br>Wilhelm-Raabe-Straße 11<br>04838 Eilenburg</p>
-          <a href="https://www.google.com/maps/search/?api=1&query=Wilhelm-Raabe-Stra%C3%9Fe+11+04838+Eilenburg" target="_blank" rel="noopener" class="mt-2 inline-block font-semibold text-brand hover:underline">Route in Google Maps öffnen</a>
-        </div>
-        <div>
-          <p class="font-bold">Einsatzgebiet</p>
-          <p class="text-neutral-700">Eilenburg und Umgebung, Dessau-Roßlau und Umgebung</p>
         </div>
       </div>
     </div>
@@ -563,7 +790,7 @@ tailwind.config = {
         <label for="f-leistung" class="mb-1.5 block text-sm font-semibold">Ihr Anliegen</label>
         <select id="f-leistung" name="leistung" class="w-full rounded-md border border-neutral-300 bg-white px-4 py-3 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30">
           <option>Kachelofen oder Kamin</option>
-          <option>Schornstein oder Kaminofen-Anlage</option>
+          <option>Schornstein und Kaminofenanlage</option>
           <option>Bad oder Fliesen</option>
           <option>3D-Entwurf</option>
           <option>Sonstiges</option>
@@ -588,8 +815,9 @@ tailwind.config = {
 <footer class="bg-ink py-10 text-white/80">
   <div class="mx-auto flex max-w-6xl flex-col gap-6 px-4 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-6">
     <div>
-      <p class="font-semibold text-white">Fliesenlegermeister und Ofenbauer Jörg Lemke</p>
-      <p>Wilhelm-Raabe-Straße 11, 04838 Eilenburg · 0160 / 15 40 370</p>
+      <p class="font-semibold text-white">Ofenbau Lemke</p>
+      <p>Fliesenlegermeister und Ofenbauer Jörg Lemke</p>
+      <p>Wilhelm-Raabe-Straße 11, 04838 Eilenburg · +49 160 / 15 40 370</p>
     </div>
     <div class="flex gap-6">
       <a href="https://ofenbau-lemke.de/impressum.htm" class="hover:text-white">Impressum</a>
@@ -600,7 +828,7 @@ tailwind.config = {
 </footer>
 
 <!-- Mobile Schnellaktion -->
-<a href="tel:+491601540370" class="fixed bottom-4 left-4 right-4 z-40 flex items-center justify-center rounded-md bg-brand py-4 text-base font-bold text-white shadow-2xl lg:hidden" aria-label="Jetzt anrufen">Jetzt anrufen: 0160 / 15 40 370</a>
+<a href="tel:+491601540370" class="fixed bottom-4 left-4 right-4 z-40 flex items-center justify-center rounded-md bg-brand py-4 text-base font-bold text-white shadow-2xl lg:hidden" aria-label="Jetzt anrufen">Jetzt anrufen: +49 160 / 15 40 370</a>
 
 <script>
 (function () {
@@ -686,11 +914,21 @@ tailwind.config = {
     const fireCap = $('#fire-cap');
     const fireEnd = $('#fire-end');
     let fcur = 0, ftarget = 0;
-    for (let i = 0; i < FN; i++) {
-      const im = new Image();
-      im.onload = () => { fframes[i] = im; if (i === Math.round(fcur)) fdraw(); };
-      im.src = 'bilder/ofen-frames/f_' + String(i + 1).padStart(3, '0') + '.jpg';
+    let floaded = false;
+    function loadFrames() {
+      if (floaded) return;
+      floaded = true;
+      /* Bei reduzierter Bewegung genügt das letzte Bild */
+      const from = reduce ? FN - 1 : 0;
+      for (let i = from; i < FN; i++) {
+        const im = new Image();
+        im.onload = () => { fframes[i] = im; fdraw(); };
+        im.src = 'bilder/ofen-frames/f_' + String(i + 1).padStart(3, '0') + '.webp';
+      }
     }
+    /* Erst nach dem ersten Bildschirm laden: beim ersten Scrollen oder 2,5 s nach dem Laden der Seite */
+    addEventListener('scroll', loadFrames, { once: true, passive: true });
+    addEventListener('load', () => setTimeout(loadFrames, 2500));
     function fsize() {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       fireCanvas.width = fireCanvas.clientWidth * dpr;
@@ -742,56 +980,6 @@ tailwind.config = {
     mobileNav.classList.add('hidden');
     menuBtn.setAttribute('aria-expanded', 'false');
   }));
-
-  /* Projekt-Finder */
-  const finder = $('#finder');
-  const labels = {
-    ofen: 'Kachelofen oder Kamin',
-    schornstein: 'Schornstein oder Kaminofen-Anlage',
-    bad: 'Bad oder Fliesen',
-    unsicher: 'Sonstiges'
-  };
-  const texts = {
-    ofen: 'Für Kachelofen und Kamin planen wir Funktion, Heiztechnik und Design im Gespräch, bevor gebaut wird.',
-    schornstein: 'Schornstein und Ofen gehören zusammen. Wir richten die Anlage nach Ihren Wünschen aus.',
-    bad: 'Für Bad und Fliesen beraten wir bei Material und Details. Auf Wunsch gibt es vorab eine 3D-Badplanung.',
-    unsicher: 'Kein Problem. Im Gespräch klären wir, was zu Ihrem Raum und Ihren Wünschen passt.'
-  };
-  const howTexts = {
-    gespraech: 'Der sinnvollste Start ist ein kurzes Gespräch. Rufen Sie an oder senden Sie eine Anfrage.',
-    entwurf: 'Mit dem 3D-Entwurf sehen Sie das Ergebnis in Ihrem Raum, bevor die Umsetzung beginnt.',
-    angebot: 'Beschreiben Sie Ihr Vorhaben in der Anfrage. Wir melden uns mit den nächsten Schritten.'
-  };
-  const state = { what: null, how: null };
-  function showStep(n) {
-    $$('[data-step]', finder).forEach(s => s.classList.toggle('hidden', s.dataset.step !== String(n)));
-  }
-  function resetOpts(group) { $$('.opt[' + group + ']', finder).forEach(b => b.setAttribute('aria-pressed', 'false')); }
-  $$('[data-what]', finder).forEach(btn => btn.addEventListener('click', () => {
-    resetOpts('data-what');
-    btn.setAttribute('aria-pressed', 'true');
-    state.what = btn.dataset.what;
-    setTimeout(() => showStep(2), reduce ? 0 : 180);
-  }));
-  $$('[data-how]', finder).forEach(btn => btn.addEventListener('click', () => {
-    resetOpts('data-how');
-    btn.setAttribute('aria-pressed', 'true');
-    state.how = btn.dataset.how;
-    $('#finder-result').textContent = 'Empfehlung: ' + labels[state.what];
-    $('#finder-text').textContent = texts[state.what] + ' ' + howTexts[state.how];
-    setTimeout(() => showStep(3), reduce ? 0 : 180);
-  }));
-  $('#finder-back').addEventListener('click', () => showStep(1));
-  $('#finder-reset').addEventListener('click', () => {
-    state.what = null; state.how = null;
-    $$('.opt', finder).forEach(b => b.setAttribute('aria-pressed', 'false'));
-    showStep(1);
-  });
-  $('#finder-send').addEventListener('click', () => {
-    $('#f-leistung').value = labels[state.what];
-    document.getElementById('kontakt').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
-    $('#f-name').focus({ preventScroll: true });
-  });
 
   /* Anfrageformular: öffnet das E-Mail-Programm, keine Erfolgsmeldung ohne Versand */
   const form = $('#anfrage');
